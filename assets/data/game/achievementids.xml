@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ids>
+	<iphone>
+		<string>com.ftg.score.youreanatural</string>
+		<string>com.ftg.score.amateurperfectionist</string>
+		<string>com.ftg.score.professionalperfectionist</string>
+		<string>com.ftg.score.bonusperfectionist</string>
+		<string>com.ftg.score.whatafinish</string>
+		<string>com.ftg.score.leaveittothepros</string>
+		<string>com.ftg.score.rewritinghistory</string>
+		<string>com.ftg.score.aceofspades</string>
+		<string>com.ftg.score.aceyourbets</string>
+		<string>com.ftg.score.acelegend</string>
+		<string>com.ftg.score.acetastic</string>
+		<string>com.ftg.score.kingofaces</string>
+		<string>com.ftg.score.firstonedown</string>
+		<string>com.ftg.score.youwontseemanygoalsbetterthanthat</string>
+		<string>com.ftg.score.semiprofessional</string>
+		<string>com.ftg.score.professional</string>
+		<string>com.ftg.score.clubcaptain</string>
+		<string>com.ftg.score.international</string>
+		<string>com.ftg.score.worldclass</string>
+		<string>com.ftg.score.superstar</string>
+		<string>com.ftg.score.megastar</string>
+		<string>com.ftg.score.legend</string>
+		<string>com.ftg.score.ultralegend</string>
+		<string>com.ftg.score.eralegend</string>
+		<string>com.ftg.score.2010schampion</string>
+		<string>com.ftg.score.2000schampion</string>
+		<string>com.ftg.score.1990schampion</string>
+		<string>com.ftg.score.1980schampion</string>
+		<string>com.ftg.score.2010slegend</string>
+		<string>com.ftg.score.2000slegend</string>
+		<string>com.ftg.score.1990slegend</string>
+		<string>com.ftg.score.1980slegend</string>
+		<string>com.ftg.score.halfwaythere</string>
+		<string>com.ftg.score.score</string>
+		<string>com.ftg.score.makinganameforyourself</string>
+	</iphone>
+</ids>

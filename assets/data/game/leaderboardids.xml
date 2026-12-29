@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ids>
+    <string>com.ftg.score.starsleaderboard</string>
+    <string>com.ftg.score.acesleaderboard</string>
+    <string>com.ftg.score.starsleaderboardonline</string>
+    <string>com.ftg.score.dailystarsleaderboardonline</string>
+</ids>

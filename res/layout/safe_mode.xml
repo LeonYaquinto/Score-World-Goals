@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:padding="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Score! Safe Mode" />
+    <Button android:layout_gravity="right" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:text="Send Profile" android:onClick="SendProfileQuestion" />
+    <Button android:layout_gravity="right" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:text="Reset Profile" android:onClick="ResetProfileQuestion" />
+    <Button android:layout_gravity="right" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:text="Force Re-downloads" android:onClick="ForceReDownloadsQuestion" />
+    <Button android:layout_gravity="right" android:id="@id/safe_mode_button_id" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:text="Resign All MP Matches" android:onClick="ResignMatchesQuestion" />
+    <TextView android:id="@id/textResult" android:padding="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="" />
+</TableLayout>

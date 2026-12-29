@@ -1,0 +1,2460 @@
+Manifest-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_icon_focus_dark.9.png
+SHA1-Digest: l4wPPYunAqUs5TQYb14SXXQJQ+I=
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_icon_normal_light.9.png
+SHA1-Digest: 6rSm6kORk3gR7sN+Kxa8/fR2reU=
+
+Name: assets/WP8/tiles/FlipCycleTileMedium.png
+SHA1-Digest: bp+TYMPsoKf2CrFDxXq37C+6qO0=
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_text_pressed_dark.9.png
+SHA1-Digest: UXCDxpOg7UXbnFoDNGrU88J4zC4=
+
+Name: assets/data/models/ball/ball_2.xgm
+SHA1-Digest: KYdCbUKfvM+dNluMaqqIpTUKif4=
+
+Name: res/drawable/common_signin_btn_icon_light.xml
+SHA1-Digest: zbHMKjWzc1DO4sGXIkYuQ7su59k=
+
+Name: assets/data/models/player/hair/hair_2_1.xgm
+SHA1-Digest: 9XXr+5Dm7nIueTtXZwLfrII+jns=
+
+Name: res/drawable-xhdpi-v4/ic_plusone_medium_off_client.png
+SHA1-Digest: zeUJW+N1oH+oj9U7hL70+0TC4pk=
+
+Name: assets/data/fe/ui/photo3.jpg
+SHA1-Digest: 4gSVcDHTsWfh+6zpKM072k87ETY=
+
+Name: assets/data/text/shirtnumber_0.fnt
+SHA1-Digest: aZyrJ264SbYxNvF0V2kjbCgdHZ8=
+
+Name: assets/data/models/player/hair/hair_1_4.xgm
+SHA1-Digest: JievTQYDKvt9PGVAea3nbtdW/JE=
+
+Name: assets/data/fe/kiticon/kiticon_11.png
+SHA1-Digest: AdwXSAYU8NQiNyA6CgvJhl05lwU=
+
+Name: assets/data/fe/adverts/advert_dls_new.jpg
+SHA1-Digest: JXQMWV2IX6eLwt11ZzfhnAViFa0=
+
+Name: res/drawable-xhdpi-v4/messenger_bubble_small_blue.png
+SHA1-Digest: hJP0D6AuFGzly3XLWgt+VI/j3po=
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_icon_disabled_focus_lig
+ ht.9.png
+SHA1-Digest: UnGnluRjvPtWCPTuaQl6cAdhCys=
+
+Name: res/drawable-mdpi-v4/messenger_bubble_large_white.png
+SHA1-Digest: UH+ZFSGjMpKY4r/vO5qsG83rjTw=
+
+Name: assets/data/models/player/hair/hair_14_2.xgm
+SHA1-Digest: DQlu1YJ0/CxGq83xupIZZ7LdhL0=
+
+Name: assets/data/levels/lvl_00101.dat
+SHA1-Digest: f8iFqpm0AvuRLcCfLCeHnza7aGE=
+
+Name: assets/data/levels/lvl_00004.dat
+SHA1-Digest: aLzT4Wp6V2NfaKRb5zLbOIT7MzM=
+
+Name: assets/data/fe/groups/group_en.jpg
+SHA1-Digest: rfafT63e3VS/6UtnrxToPUzkVss=
+
+Name: assets/data/fe/adverts/advert_milan_a.jpg
+SHA1-Digest: kDY4shOV4zLiKiaDD9qqHpVWs6Y=
+
+Name: assets/data/levels/lvl_00020.dat
+SHA1-Digest: xymlIOkFujdzDbBctF8CRK27SIk=
+
+Name: assets/data/fe/feats/fe_feat_silver.png
+SHA1-Digest: R8QUyK6wlGD41vLtT+YxIe+V8xc=
+
+Name: assets/data/levels/lvl_00139.dat
+SHA1-Digest: hLCZOXIRcuPEZekP/06E7UrYRuU=
+
+Name: assets/data/models/player/textures/boots_8.png
+SHA1-Digest: ifvaK9ofqysVRTxZIjSw/micPc8=
+
+Name: assets/data/fe/ui/left_arrow.png
+SHA1-Digest: Km1c6/JDXqEZYnGaGN5uswUc+M0=
+
+Name: assets/data/levels/lvl_00091.dat
+SHA1-Digest: Tu5cCgSVfhjk50fkp8li/MDcQb8=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_icon_pressed_dark.9.png
+SHA1-Digest: TwWXY0poQcBhLXrZXIM9dyV+eP4=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_icon_disabled_dark.9.png
+SHA1-Digest: pCIvTjWlEd+72lf6cxDeEv/N0Pg=
+
+Name: res/drawable-xxhdpi-v4/com_facebook_button_like_icon_selected.pn
+ g
+SHA1-Digest: NSlYeM2+QKHBQXTX6bFC/uBEsM4=
+
+Name: assets/data/levels/lvl_00074.dat
+SHA1-Digest: jnrjgPZU8LTAe1hAIhg0x4Wxngs=
+
+Name: assets/data/x_android/levels.dat
+SHA1-Digest: junkZJPYagr5oVLl+IPC7WXOTgg=
+
+Name: assets/data/levels/lvl_00066.dat
+SHA1-Digest: F0++SzNyyOCgefRkg15JhNE86Ao=
+
+Name: assets/data/models/player/hair/hair_6_4.xgm
+SHA1-Digest: kwCYnMXPkb58WQie83NPbdeiHXg=
+
+Name: assets/data/fe/ui/userlevel4.png
+SHA1-Digest: NNoo2FAUn7rTmTuZQxBpUgVZDN8=
+
+Name: assets/data/levels/lvl_00083.dat
+SHA1-Digest: yV8dYsgKNm1HcjkAyxCdaHXUB8w=
+
+Name: assets/data/fe/ui/googleplus_signedin.png
+SHA1-Digest: 2Ez0Jc0MFJFNPBkuQ3TkLjLSVtA=
+
+Name: assets/data/fe/kiticon/kiticon_6.png
+SHA1-Digest: Ou4iW4lVxExPQs7cDR4nA7hMArg=
+
+Name: assets/data/models/specialfx/snowflake.png
+SHA1-Digest: n7x0ZWV3C2Nu8Pq50GlvUmFrYbM=
+
+Name: lib/armeabi-v7a/libSCW.so
+SHA1-Digest: b/Y1a9o4YpC2DXmmRBetQGESymI=
+
+Name: assets/data/text/shirtnumber_3_00.png
+SHA1-Digest: jtdSs3Ea7I05WXwipogUPU2irGY=
+
+Name: assets/data/game/achievementids.xml
+SHA1-Digest: jgYVwm0V/ZOGAoYrjU95TbXECCc=
+
+Name: res/drawable/splash_screen.png
+SHA1-Digest: 1FbJdEE2xEKsvyfNx/0//m+H/Qg=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_icon_focus_dark.9.png
+SHA1-Digest: GWc6ybKC9nsIf6Z+0RBEJ2TFdQ0=
+
+Name: assets/data/licensed/kits/ben_1213_1.png
+SHA1-Digest: egsTtRF2+xeo423IjUQKrWyVAlw=
+
+Name: assets/data/models/player/textures/hair_all_spec.png
+SHA1-Digest: rm+UmNEhCD4uTYTwEB1XnRsmodo=
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_text_normal_dark.9.png
+SHA1-Digest: 0sCo4kwonCjyXdol2LjGSe4b7T8=
+
+Name: assets/data/levels/lvl_00012.dat
+SHA1-Digest: WAc8oZ20WDLRNhJd5U40JCw+rHw=
+
+Name: assets/data/fe/groups/group_roe_1314_1.jpg
+SHA1-Digest: 11cdVLEjg6AZXTicK6IsAwe9AYA=
+
+Name: res/drawable/common_signin_btn_text_dark.xml
+SHA1-Digest: f0Zkh1uBSWycApwYTTBJnkqrghg=
+
+Name: res/drawable-hdpi-v4/messenger_button_send_round_shadow.png
+SHA1-Digest: EW7V9t/diIgTNKUYtVYlmxkQo6c=
+
+Name: assets/data/fe/kiticon/kiticon_10.png
+SHA1-Digest: Qkcp70/qHEvavt9N4m+0LqdXpF0=
+
+Name: assets/data/fe/ui/photo4.jpg
+SHA1-Digest: zG+3CFWfRbIGOBXWW2VdOSBwIvg=
+
+Name: res/drawable-mdpi-v4/com_facebook_button_like_icon_selected.png
+SHA1-Digest: kUmUey5QabQ95BgU5hktOm3ZlMs=
+
+Name: assets/data/fe/adverts/advert_score_faq.jpg
+SHA1-Digest: /SijHPLzpI9WDKuwPFKwQZfw+mQ=
+
+Name: assets/data/models/player/textures/skin_blackmedium_2.png
+SHA1-Digest: s4aO/SLDn+gqOUryu1mVHRlaYI8=
+
+Name: assets/data/fe/groups/group_it.jpg
+SHA1-Digest: gOddsAjlh7UB/IhF7j0wk/E1qaE=
+
+Name: res/drawable-xhdpi-v4/messenger_bubble_small_white.png
+SHA1-Digest: ebt5KZsyVvmjR3vJxHxmhpJgvnE=
+
+Name: assets/data/models/player/hair/hair_1_5.xgm
+SHA1-Digest: yFhm70j7y7qWrPfjR78QCPJD9+I=
+
+Name: assets/data/models/player/hair/hair_2_2.xgm
+SHA1-Digest: DCAFQnaJJK8LqwKQ/rn6e+dOY4c=
+
+Name: assets/data/fe/ui/box_chat.png
+SHA1-Digest: Dtov43CXsdctO6VFhEua4zQxKZU=
+
+Name: assets/data/text/shirtnumber_1.fnt
+SHA1-Digest: pJKF+b4hV8crYc2E+pKuOXpqKpE=
+
+Name: res/drawable-hdpi-v4/messenger_bubble_large_white.png
+SHA1-Digest: 4yGvGdjlMJ4TZ+MOpB2oz1HN0Ag=
+
+Name: assets/data/levels/lvl_00102.dat
+SHA1-Digest: wp2Xr49+sW7CPVaJPymx/KQ6nHo=
+
+Name: assets/data/models/player/textures/facialhair_moustache.png
+SHA1-Digest: h0CIlV779zgnLeneBWgoqab7SeY=
+
+Name: res/drawable/com_facebook_button_background.xml
+SHA1-Digest: OROYkwQRHXPFBK25V24Igm7uT2w=
+
+Name: assets/data/text/font_scoreboard.fnt
+SHA1-Digest: 98fdHusOdxzUicRbdXdnvtkZEDQ=
+
+Name: assets/data/fe/ui/missing.png
+SHA1-Digest: K7MEggrlX3pWh0Ag2vWmWFkQABc=
+
+Name: assets/data/models/corner flag/corner_flag.xgm
+SHA1-Digest: BupEj9KnFbriLh1MvrSRq6JV70c=
+
+Name: assets/data/models/player/textures/facialhair_beard.png
+SHA1-Digest: JFvy9x/Js1zPyU0rws1LhhVFvxA=
+
+Name: assets/data/levels/lvl_00003.dat
+SHA1-Digest: ji4WfFpZep86sg9sVLLQH1poAAE=
+
+Name: assets/data/licensed/kits/lfc_1314_1.png
+SHA1-Digest: g2rCJbfPivNsquIK5BYjyeBNAw0=
+
+Name: assets/data/fe/ui/userlevel5.png
+SHA1-Digest: +3IzL/XeEK7/0rZDG1XyzzOfUkE=
+
+Name: assets/data/levels/lvl_00067.dat
+SHA1-Digest: KVsEaRXhbGzgEUq4wX7dgoXXENA=
+
+Name: assets/data/levels/lvl_00084.dat
+SHA1-Digest: GhIDwkAWFt4/UEHTKBfCmUFItRI=
+
+Name: assets/data/models/player/hair/hair_6_3.xgm
+SHA1-Digest: 9UzGzZt7/J2yfr9SYsL4oH7gDwY=
+
+Name: assets/data/models/player/textures/boots_9.png
+SHA1-Digest: ERLAoK7VgEL2l7E+fFCLQ605Hxk=
+
+Name: res/drawable-mdpi-v4/ic_plusone_small_off_client.png
+SHA1-Digest: 5whZWZwuRck5OpUfQtK68/nh9Ac=
+
+Name: assets/data/models/player/hair/hair_14_3.xgm
+SHA1-Digest: /W3IUeBemL+ikuhLHAgz7SEv1fw=
+
+Name: assets/data/shaders.xmat
+SHA1-Digest: cci6mk6ODsnkOgDjSMpteHUn48w=
+
+Name: assets/data/fx/arrow.png
+SHA1-Digest: r4J6SATTXZSI4eCfo+MyJA6B0NE=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_text_focus_light.9.png
+SHA1-Digest: nKaHZR/SZMMQaMr3tIMJk0K1+k0=
+
+Name: assets/data/models/player/textures/skin_blackmedium_1.png
+SHA1-Digest: beic3A2mJilU3pNqfzpIOhbe0aU=
+
+Name: assets/data/fe/groups/group_brazil.jpg
+SHA1-Digest: 2Tv3vwDaCh3daA5wfS8B9tv0E84=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_icon_disabled_dark.9.png
+SHA1-Digest: VfF1Y+3CjDiM4dG+tUnOEInJ2T8=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_blue_topnub.png
+SHA1-Digest: rxKAStLl/8uIoZskTt6N9AMuG+I=
+
+Name: assets/data/levels/lvl_00073.dat
+SHA1-Digest: etjMY4BNC/0m/Wh6r4yURWu7txk=
+
+Name: assets/data/models/player/kits/templates/kittemplate_mask_sash.p
+ ng
+SHA1-Digest: siOBNn2VlVXBiCwE2OTCJhY2Z9g=
+
+Name: assets/data/levels/lvl_00013.dat
+SHA1-Digest: 2aa2ar24kW2L9HkMqAFdPIDychU=
+
+Name: assets/data/fx/dash0.png
+SHA1-Digest: jgbo2x6mufQsJL517w8MYws/8OM=
+
+Name: assets/data/fe/kiticon/kiticon_7.png
+SHA1-Digest: TtUiEZvEj5zLKEcoe5yRafHKkIo=
+
+Name: assets/data/levels/lvl_00090.dat
+SHA1-Digest: LktEhcKHBG16ulEdLndtCj3s/44=
+
+Name: assets/data/models/ball/ball_1.xgm
+SHA1-Digest: 3x8dPUYrZugv7tAkkYCnAnDUL/k=
+
+Name: assets/data/models/stadium.pak
+SHA1-Digest: 7CyZ0w+7NkZ82S+Zv1DJZ1+zJIw=
+
+Name: assets/data/licensed/kits/ben_1213_2.png
+SHA1-Digest: wpE4SkCUT0uhweMUbkLjdDu/5h4=
+
+Name: assets/data/licensed/kits/acm_1213_4.png
+SHA1-Digest: sHgMYU+IiIwBlwQ2hlychVo3U/4=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_black_background.9.png
+SHA1-Digest: uxEQ5CeVdDLdVI/wV2UpqEvNpQ4=
+
+Name: assets/data/models/player/textures/skin_asian_2.png
+SHA1-Digest: kFTM2nPvVzFulQasbR5DSTfpWKY=
+
+Name: assets/data/levels/lvl_00002.dat
+SHA1-Digest: Io4L2pPxJHSBcoxqZk3L8rsuaQY=
+
+Name: assets/data/fe/ui/userlevel_back.png
+SHA1-Digest: zUdFyJEfwS/9SbkAuhrg8sLyWyI=
+
+Name: assets/data/fe/kiticon/kiticon_4.png
+SHA1-Digest: C35dZbvogD6CF5oXGGDMQdEoGA8=
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_icon_disabled_focus_dar
+ k.9.png
+SHA1-Digest: UnGnluRjvPtWCPTuaQl6cAdhCys=
+
+Name: assets/data/fe/ui/messagebox.png
+SHA1-Digest: UP+D0rFCdDJ0lKaXHDmNdySB2YQ=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_text_normal_light.9.png
+SHA1-Digest: +gmuhIqM5fxBv3rZoih1jHA7u0A=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_text_disabled_light.9.png
+SHA1-Digest: 8t8fYpBPxPeFuWeBGdYiV/u6+vM=
+
+Name: assets/data/text/shirtnumber_0_00.png
+SHA1-Digest: KYt+rqBIyABTuh6iSKbf0q7vHNY=
+
+Name: res/drawable-tvdpi-v4/ic_plusone_medium_off_client.png
+SHA1-Digest: JCchW37ep9rQAe5fTxcGI2f2woY=
+
+Name: assets/data/game/staticnetverts.dat
+SHA1-Digest: lmg91lvSmUXIa6aEkd6vrQCShUU=
+
+Name: assets/data/text/scw_credits.xlc
+SHA1-Digest: RJ/6HLVvNAG2hB7/NqF8jeEGiT8=
+
+Name: assets/data/text/shirtnumber_2.fnt
+SHA1-Digest: S1BPiE5sUxVdpvqTOyFWvCW056Q=
+
+Name: assets/data/fe/groups/group_asia.jpg
+SHA1-Digest: 25dX0fO+B3ima+8GppAaIYclfHY=
+
+Name: assets/data/models/player/hair/hair_13_3.xgm
+SHA1-Digest: zFawEYhq5cSm44AHkedfvCIFXdw=
+
+Name: assets/data/models/player/hair/hair_6_2.xgm
+SHA1-Digest: 1lVpnYmouwG77FM/FxigbegANco=
+
+Name: assets/data/models/player/hair/hair_14_4.xgm
+SHA1-Digest: A2a8zPulJPO9aLcvVbFSF291wYE=
+
+Name: assets/data/levels/lvl_00138.dat
+SHA1-Digest: LCP7q/k3GrZ/vquWbAmfUtH0KzY=
+
+Name: assets/data/fe/ui/finger.png
+SHA1-Digest: H6F33PF7VDgMblGPpPhRyED7MfA=
+
+Name: assets/data/licensed/logos/logo_lfc.png
+SHA1-Digest: NGK9GPL2FUI1SowWIcL0yChxEmk=
+
+Name: res/drawable-hdpi-v4/scw_icon.png
+SHA1-Digest: BsSF5YaxWTXkKGJYOf1n6TT7HC8=
+
+Name: assets/data/fe/ui/levels_1.png
+SHA1-Digest: XdnIl/rlIY+1xmB5j11jcifeAKE=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_icon_disabled_light.9.png
+SHA1-Digest: VfF1Y+3CjDiM4dG+tUnOEInJ2T8=
+
+Name: assets/data/fe/feats/fe_feat_gold.png
+SHA1-Digest: hsf7UP+4JzZTBcj+SVItY3A5uuM=
+
+Name: assets/data/levels/lvl_00014.dat
+SHA1-Digest: XCGgL5FdPYSLgnckNG2P2pOVk0Y=
+
+Name: assets/data/models/player/body/body_0_1.xgm
+SHA1-Digest: yMltbM1E4gozRj9DM1fopuPipm4=
+
+Name: assets/data/models/pitch/alpha_cloud.png
+SHA1-Digest: osjTko8ylseA4nbevc4PPdUVjtc=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_black_topnub.png
+SHA1-Digest: bkx9QZs8aYlH6Bbt1aDDs/ZXWws=
+
+Name: assets/data/models/player/hair/hair_7_2.xgm
+SHA1-Digest: 1h21+kViqddoIB6zDO6hGzZJJlY=
+
+Name: assets/data/licensed/kits/lfc_1213_1.png
+SHA1-Digest: CJ/eAu6iRcUYHD0WkNDI6L5xMtU=
+
+Name: assets/data/models/player/head/head_0_1.xgm
+SHA1-Digest: pTwuG7xWwG5WT31NmtLhVdhkjyE=
+
+Name: assets/data/models/player/textures/boots_6.png
+SHA1-Digest: yiITdts4JLNZlK74cf9VJwAxG/I=
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_text_disabled_focus_dar
+ k.9.png
+SHA1-Digest: wv2dVvaU2YokwLE9rPy/vR71x8o=
+
+Name: res/layout/messenger_button_send_white_small.xml
+SHA1-Digest: QB4UTe7HDxA0giJJtjvoZ4+i94Q=
+
+Name: assets/data/levels/lvl_00057.dat
+SHA1-Digest: 8A2sOLITU1uYsmSH45r1h8Las9M=
+
+Name: assets/data/audio/se.bnk
+SHA1-Digest: HpPPil+neZfvts7FV9BecpyCOCQ=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_black_xout.png
+SHA1-Digest: +NOQmfBahK9wgyl14UEHXrBM1lQ=
+
+Name: res/drawable-xxhdpi-v4/messenger_bubble_large_white.png
+SHA1-Digest: SElsOnWMeHzY0am0ees3XrgEy4M=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_text_normal_dark.9.png
+SHA1-Digest: bIAQSJr/EfWZjIQk19BSgzvxEPU=
+
+Name: assets/data/models/player/textures/skin_blackmedium_0.png
+SHA1-Digest: p4vDzR7ZEVP52oI1U5vuW6wYI34=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_text_pressed_light.9.png
+SHA1-Digest: y5NEiGadCzArYseq09UiAUCI9Ys=
+
+Name: assets/data/levels/lvl_00085.dat
+SHA1-Digest: wG92WndUHKAQsSpVgMRMAcuMo7I=
+
+Name: assets/data/levels/lvl_00072.dat
+SHA1-Digest: 8WP3sMLY+ETnttv0IntnloOKVU4=
+
+Name: assets/data/licensed/kits/lfc_1314_0.png
+SHA1-Digest: oEoOsS4ysnzTiYLuUJ9DLamYqIY=
+
+Name: assets/data/fe/adverts/advert_juventus_a.jpg
+SHA1-Digest: EQcpl85ph6XejAGcvLTnWKkFbUA=
+
+Name: assets/data/models/player/hair/hair_12_5.xgm
+SHA1-Digest: gAGfZakwqZfjXRXMou+f0/BRDPY=
+
+Name: assets/data/text/font_ticket.fnt
+SHA1-Digest: VEzq41eciBAj2AE/x6DfIHqW/y4=
+
+Name: assets/data/models/player/textures/skin_asian_1.png
+SHA1-Digest: +z+Be1bnAAkwwhOGKIVRemPWhIs=
+
+Name: assets/data/models/player/textures/boots_10.png
+SHA1-Digest: raV8HriezRVJIFeBisi8fu6qCvQ=
+
+Name: assets/data/text/font_scoreboard_00.png
+SHA1-Digest: UrkIo0volysYq0lZjVxDD7tDZFA=
+
+Name: assets/data/models/goal/goalframe.png
+SHA1-Digest: wwA1eyc8Qx7+4EDPcPx9hxjwmDY=
+
+Name: res/drawable-mdpi-v4/com_facebook_close.png
+SHA1-Digest: 3ghe2qEAIfHDS2Vog44GyFmuhsA=
+
+Name: res/drawable-xxhdpi-v4/powered_by_google_dark.png
+SHA1-Digest: gfHaH8EPI7tPXVeskcJGZH2tiRQ=
+
+Name: assets/data/fe/kiticon/kiticon_5.png
+SHA1-Digest: xtG5N/JvJ477dZB5NqGHIQ7IpBg=
+
+Name: assets/data/text/font_japanese.fnt
+SHA1-Digest: VRhd7/H8hPo509VS/fMIMUhN1C8=
+
+Name: res/drawable-xxhdpi-v4/ic_plusone_standard_off_client.png
+SHA1-Digest: meTbFvJL0s3oA4sDj2GzpobVb3Q=
+
+Name: assets/data/models/player/kits/templates/kittemplate_mask_gradie
+ nt.png
+SHA1-Digest: qzgzi+Pipyxfq+B7zkHoLIQWCTY=
+
+Name: assets/data/levels/lvl_00001.dat
+SHA1-Digest: 74Jf9go6Y7O9QQ6ezB7uqzlvQ8U=
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_icon_pressed_dark.9.png
+SHA1-Digest: +96NH1NJOncqgaIjD9wfzefrtIw=
+
+Name: assets/data/levels/lvl_00021.dat
+SHA1-Digest: dy/3JelwphUacPI5xtrPtrLnUgE=
+
+Name: assets/data/levels/lvl_00064.dat
+SHA1-Digest: YIdH1weCFTFdZR7p2r8PvHMSS3o=
+
+Name: assets/WP8/tiles/FlipCycleTileLarge.png
+SHA1-Digest: 9ZfXnvEbsRISp8vuMZC3a5sbwUU=
+
+Name: assets/data/models/player/hair/hair_13_4.xgm
+SHA1-Digest: /lZYdGSwtM6LWSFfxR7KR0QTxCk=
+
+Name: assets/data/levels/lvl_00093.dat
+SHA1-Digest: 4QEJGkFWK2qMvU8GDHjVwi194OA=
+
+Name: assets/data/models/player/hair/hair_6_1.xgm
+SHA1-Digest: 5pGobFan+JKE27xC41qgfJxJdvw=
+
+Name: assets/data/levels/lvl_00100.dat
+SHA1-Digest: latViQHXoR9uGdXBIElvD64sb+0=
+
+Name: assets/data/text/shirtnumber_3.fnt
+SHA1-Digest: Dic/DEqFjR2feJpBcqb5gvjIAbA=
+
+Name: assets/data/levels/lvl_00059.dat
+SHA1-Digest: Q1GctFq5yvAas1B37pP6bsbGcpo=
+
+Name: assets/data/levels/lvl_00015.dat
+SHA1-Digest: O1RinVEV4Y/yLdoaKODAEVtz6Ro=
+
+Name: res/layout/com_facebook_tooltip_bubble.xml
+SHA1-Digest: 7EjdoljV53dSaBrmCrT7hwmllck=
+
+Name: assets/WP8/tiles/IconicTileSmall.png
+SHA1-Digest: HAJIXGejGFrzHwkYLLN4ekyFEBE=
+
+Name: assets/data/licensed/kits/lfc_1213_0.png
+SHA1-Digest: ul1AXTtq7QQ+GVeCehvQmaRb6y0=
+
+Name: assets/data/models/player/textures/boots_7.png
+SHA1-Digest: hJqHVdrvjaHbtbh2/iTVJlr5FGc=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_blue_bottomnub.png
+SHA1-Digest: mQ3CAtvuslifIzCG9WBbt2IEob8=
+
+Name: assets/data/levels/lvl_00058.dat
+SHA1-Digest: gfNsAdw7wwQaK2PR72Y0w966sFM=
+
+Name: res/layout/messenger_button_send_blue_large.xml
+SHA1-Digest: oVjRFhxifbVsSrO71dfLTidng/Y=
+
+Name: assets/api_key.txt
+SHA1-Digest: JEJo3d87057xZcsNDqQPU7pVOUM=
+
+Name: assets/data/levels/lvl_00065.dat
+SHA1-Digest: clJsQ19R4AEcnwFamewiWEVyhGw=
+
+Name: assets/data/models/goal/net3.pvrx
+SHA1-Digest: KZZMHmpXnYepIPh86Sauveajo7M=
+
+Name: assets/data/levels/lvl_00022.dat
+SHA1-Digest: TsNDn4KFZ2quaHjmoDZUQ4ieTf4=
+
+Name: assets/data/models/player/hair/hair_7_1.xgm
+SHA1-Digest: LSFdPD95sF3Xq3QhjVMgOAeQmOk=
+
+Name: assets/data/models/player/textures/gloves_9.png
+SHA1-Digest: /xw1g27j+Zvo7dkgyiA+XIhWHh4=
+
+Name: assets/data/levels/lvl_00092.dat
+SHA1-Digest: 20Q+Wt5MJM0OvxQcMH/oxlDQIfI=
+
+Name: assets/data/models/player/hair/hair_13_5.xgm
+SHA1-Digest: q+g7Pl/8Va9WtTCDgj2xC8VMsJY=
+
+Name: assets/data/levels/lvl_00137.dat
+SHA1-Digest: zRLDSvR41hFkD4pcgnCKAElSzjY=
+
+Name: assets/data/licensed/kits/ben_1213_0.png
+SHA1-Digest: LsAMXU5MyIo9yz/SgrBp/m7ee1w=
+
+Name: res/drawable-xhdpi-v4/com_facebook_close.png
+SHA1-Digest: OGFKQ7QhUQCfytXd5dfPsaUil0w=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_text_focus_dark.9.png
+SHA1-Digest: /5RFzsw1zwQJHkUKjDGzni0BQNE=
+
+Name: assets/data/models/player/textures/gloves_0.png
+SHA1-Digest: 5GhJxEygFjO2ug2hragMas4lT9s=
+
+Name: assets/data/models/player/head/head_0_2.xgm
+SHA1-Digest: SP4chYsUSztUvbLIlnfGmoeAwnk=
+
+Name: assets/data/text/shirtnumber_1_00.png
+SHA1-Digest: roB6xnRL6i3Fkwk5FVFMDpJEcaQ=
+
+Name: res/color/common_signin_btn_text_dark.xml
+SHA1-Digest: ckaqNTJ/ssip8CgamPeJDHKpJUc=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_icon_disabled_dark.9.png
+SHA1-Digest: FMoZxbKyy1t4RWJZNFgkkfl6R2I=
+
+Name: res/drawable-xxhdpi-v4/ic_plusone_small_off_client.png
+SHA1-Digest: hMf/FoHQ1ncswR3Ha2oj+rtb3FA=
+
+Name: assets/data/fe/groups/group_0.jpg
+SHA1-Digest: jO+ldpSkBk6KSI4GkHjS0ml+AK4=
+
+Name: assets/data/fe/keyboard/exported_16486fdd_00.png
+SHA1-Digest: zdWawCEP+gFVODLthmhnd5vV3ow=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_text_pressed_dark.9.png
+SHA1-Digest: qaK4e1gDhaSXVr673Ke38Qdp/V4=
+
+Name: assets/data/models/player/hair/hair_14_5.xgm
+SHA1-Digest: /LnMwaN0Utx/dGGaoxIOjQXr9tw=
+
+Name: assets/data/licensed/kits/acm_1213_3.png
+SHA1-Digest: X86DEg+aL15tbGTzPOECWw/su7s=
+
+Name: assets/data/fe/ui/levels_0.png
+SHA1-Digest: +Ps4d/mr4BztVZi2/kXcfxJWa8s=
+
+Name: assets/data/models/player/hair/hair_8_1.xgm
+SHA1-Digest: hhGituzwH+L7mCBvcyAx5uxd0PU=
+
+Name: assets/data/models/sky/skybox.xgm
+SHA1-Digest: +rvE4378+CFjEaM27UK6Z+acXyQ=
+
+Name: res/drawable-xxhdpi-v4/messenger_bubble_small_white.png
+SHA1-Digest: tpXEEEeK+jNQcbuBuUzRVMQIju4=
+
+Name: assets/data/game/leaderboardids.xml
+SHA1-Digest: XRwIcNe+VxGZTBsZa6/FxRkfHGc=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_icon_focus_light.9.png
+SHA1-Digest: 9aVwwDJLurzAdd/0dY0hcfBsZLI=
+
+Name: res/layout/com_facebook_activity_layout.xml
+SHA1-Digest: /cqyZdM6AuTyUYQGZz1N+S2M8ZE=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_icon_disabled_focus_light
+ .9.png
+SHA1-Digest: dYDfYdQeVCs4/1WeSohObo/Y42U=
+
+Name: assets/data/models/player/kits/templates/kit_shading_lineardodge
+ .png
+SHA1-Digest: SVKrbWNUC4nL1MDLbGJWCeVAAzQ=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_icon_disabled_focus_dark.
+ 9.png
+SHA1-Digest: CLs5FbiMwb7vIKZyvZ2iE6odMZs=
+
+Name: res/drawable-xxhdpi-v4/com_facebook_button_icon.png
+SHA1-Digest: p7bFOF7rB5pnl5sbpyygQrLzHSU=
+
+Name: assets/data/models/player/textures/skin_blacktanned_0.png
+SHA1-Digest: BBtjBcBvsNVGq5Txb3H2U9XWAR8=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_icon_disabled_light.9.pn
+ g
+SHA1-Digest: pCIvTjWlEd+72lf6cxDeEv/N0Pg=
+
+Name: assets/data/licensed/kits/juve_1213_1.png
+SHA1-Digest: KmZxMKgRmNeEEQ3YmgrIpFGWVKM=
+
+Name: assets/data/models/player/hair/hair_12_4.xgm
+SHA1-Digest: W7Z+LiavVhLGrfU0xlSIvcu+oI4=
+
+Name: assets/data/fe/ui/social_achivements.png
+SHA1-Digest: 4avNwqtahzPKMHCG8FKMdMYb3ik=
+
+Name: assets/data/licensed/kits/rm_1213_2.png
+SHA1-Digest: 7bNuWWX9XdxEzvrN+dCN+/sipfE=
+
+Name: assets/data/models/player/hair/hair_13_1.xgm
+SHA1-Digest: lhvx0a5baWHD+hSPP42J3o6vFhU=
+
+Name: assets/data/fe/groups/group_de.jpg
+SHA1-Digest: LffD03o6KkO0m701M9kse0f4esw=
+
+Name: assets/data/levels/lvl_00094.dat
+SHA1-Digest: N+fj5xmnde9DR9kENm8A2BG56NU=
+
+Name: assets/data/levels/lvl_00128.dat
+SHA1-Digest: fc0//v+OgdXPpKZlHNfDRDe9fo0=
+
+Name: assets/data/models/player/hair/hair_10_3.xgm
+SHA1-Digest: EJCM7EFGAsNhrE5h12Qw3yNoPgc=
+
+Name: assets/data/fe/groups/group_eu_1213.jpg
+SHA1-Digest: y00qBB6Pne3qm8f2Z3LJB8qDGds=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_text_focus_light.9.png
+SHA1-Digest: CbQKQR4v+KUpSOw8jtj/8rngelU=
+
+Name: assets/data/models/player/textures/skin_blacklight_0.png
+SHA1-Digest: cXzClZvsCGopi3yPM2Aut7Utg6I=
+
+Name: assets/data/fe/ui/facebook_signin.png
+SHA1-Digest: Gp+tJcxBFRjk/cs0GHopknLaPOY=
+
+Name: assets/data/licensed/kits/cfc_1314_2.png
+SHA1-Digest: 0dWaiGwDkrtDFFICcxa8Gqlji00=
+
+Name: assets/data/models/goal/net5.pvrx
+SHA1-Digest: EOKB78/wFmhTUuPwHh1vrTu2WaI=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_icon_normal_dark.9.png
+SHA1-Digest: CG3lDkcP/GHQTYwc/aOmdEm1/oA=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_blue_topnub.png
+SHA1-Digest: 8xf5T2QSgzy/NKnf0KaAztuK+8s=
+
+Name: assets/data/fe/groups/group_1001.jpg
+SHA1-Digest: oUpFNHKnSnGZILm+XbgTmB1BhSk=
+
+Name: assets/data/levels/lvl_00040.dat
+SHA1-Digest: MzCHmFEdhjcE0O+xa+QCWQtis80=
+
+Name: AndroidManifest.xml
+SHA1-Digest: y2unGqrc6W8SYdvbh/Xj/vcT2W8=
+
+Name: assets/data/fe/kiticon/kiticon_14.png
+SHA1-Digest: iDRIBnPqa9o18WZVN2OCYIfI+uQ=
+
+Name: assets/data/levels/lvl_00112.dat
+SHA1-Digest: WJjgWEmRt7C3EVoy9oClVMEt3kM=
+
+Name: assets/data/levels/lvl_00023.dat
+SHA1-Digest: PGBgpElp05MRZPX6TyqRUx7WNAU=
+
+Name: res/drawable-mdpi-v4/ic_plusone_standard_off_client.png
+SHA1-Digest: 5mRZ2sFLI0LRLV8zEdkzMhgnR9I=
+
+Name: assets/data/models/player/textures/gloves_8.png
+SHA1-Digest: DbwQVWl7Gn6UcQ6ERvrw01POQzU=
+
+Name: res/drawable-hdpi-v4/com_facebook_button_send_icon.png
+SHA1-Digest: 5JUy2D8AoVSiyMAFOLjvG5mlxrE=
+
+Name: assets/data/fe/adverts/advert_fts.jpg
+SHA1-Digest: K4suTC/B6w4uaKwzN4Xzj2HnHZ0=
+
+Name: assets/data/models/pitch/pattern_0.png
+SHA1-Digest: KC+uDQ9QojWN9vprQoou4WgDsaA=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_text_focus_light.9.png
+SHA1-Digest: HJdSnxPzW/dtUr+R9bfh15Nk+oo=
+
+Name: assets/data/models/player/kits/templates/kittemplate_trim_3.png
+SHA1-Digest: AiP2yoxBsP3VyZNac3u98O935qg=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_icon_pressed_light.9.png
+SHA1-Digest: 3P2Q/ZAE5zdB3clrfhpWK44ry8k=
+
+Name: assets/data/anims/anims.dat
+SHA1-Digest: V3MpudchPNvY0qtM9uMXufuF9qQ=
+
+Name: res/drawable-xhdpi-v4/messenger_bubble_large_white.png
+SHA1-Digest: vQ0YmprJhiiYqlhm28rbXZgUOpw=
+
+Name: assets/data/licensed/kits/mc_1314_2.png
+SHA1-Digest: +2tTmHq1VmlIYrLPSx175YnOOWE=
+
+Name: assets/data/fe/groups/group_rotw_1213.jpg
+SHA1-Digest: iwJglokzme76/2aTIy9G8HXh310=
+
+Name: res/drawable-xxhdpi-v4/messenger_bubble_large_blue.png
+SHA1-Digest: pNuN4N1e8WkZbMVW3IQiYv8oAy0=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_blue_background.9.png
+SHA1-Digest: ewmojyQLbwcPjW/HwZL3ryTwxZQ=
+
+Name: assets/data/models/player/body/body_0_3.xgm
+SHA1-Digest: T4GG9uLTnmUsgvv9b19P7QzURuI=
+
+Name: assets/data/fe/groups/group_en_1314.jpg
+SHA1-Digest: rPx0XoCLY02k22yK5SLTg5yeCjc=
+
+Name: assets/data/levels/lvl_00038.dat
+SHA1-Digest: 99kq0nLcUWEbfOiPI9iPU59gXT4=
+
+Name: assets/data/models/player/hair/hair_15_2.xgm
+SHA1-Digest: a+17ML4DOsP/dd31kxP9wz+z86o=
+
+Name: res/drawable-hdpi-v4/powered_by_google_dark.png
+SHA1-Digest: I/G/mu9XuPJTzwp/WdZLjQ6xTfg=
+
+Name: assets/data/fe/groups/group_cup.jpg
+SHA1-Digest: CuRnYxR8j/0+UNsQkIKCu+NxaUU=
+
+Name: assets/data/levels/lvl_00055.dat
+SHA1-Digest: zMMAjvl9jex25Ssx7tIaC0X+I/8=
+
+Name: res/drawable-xhdpi-v4/scw_icon.png
+SHA1-Digest: M5gicrYY8isa9ixUu/2ElTcnwF0=
+
+Name: assets/data/models/player/hair/hair_13_2.xgm
+SHA1-Digest: eV3JTFQIvrv96vsuGJgmFmZPQtM=
+
+Name: assets/data/models/player/head/head_1_1.xgm
+SHA1-Digest: B0DpM3GlOF9OFYaZv5b38sSZ+BA=
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_text_normal_light.9.png
+SHA1-Digest: oHKnBBbWgjP4o7A/6GgdHOh1E3M=
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_text_disabled_dark.9.pn
+ g
+SHA1-Digest: M/AuBUDrasZr5kX0EObwl5+LiN8=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_icon_normal_dark.9.png
+SHA1-Digest: NNwe3FKHs47gjoFv3kwcJmKiUOw=
+
+Name: res/drawable-mdpi-v4/scw_icon.png
+SHA1-Digest: TYqN3+41l3RQzF299YwrNFHpCQI=
+
+Name: res/drawable-mdpi-v4/messenger_bubble_small_blue.png
+SHA1-Digest: TIE/CeWTQLlND8lzFFOynfizqLI=
+
+Name: res/drawable-hdpi-v4/ic_plusone_tall_off_client.png
+SHA1-Digest: SBKgHrI8+WG2Q5nUL763ra3tcmc=
+
+Name: assets/data/licensed/kits/cfc_1314_3.png
+SHA1-Digest: e6M55tEyBBG9OEnWI++oVJSlxo0=
+
+Name: assets/data/models/player/hair/hair_11_1.xgm
+SHA1-Digest: CzsKPxw5DooKrb5SZR+ZXwRJJZs=
+
+Name: assets/data/levels/lvl_00080.dat
+SHA1-Digest: AjTx2CUM/+3jOUs3XiHEVYNqAXM=
+
+Name: assets/data/levels/lvl_00095.dat
+SHA1-Digest: Ta0FCH7qLrC+vz0YaecxTpEWRNk=
+
+Name: assets/data/models/player/hair/hair_10_2.xgm
+SHA1-Digest: HWDU++2OwByNugiJl//PRIEH9CE=
+
+Name: res/raw/mraid.js
+SHA1-Digest: 1ihS6X++niIDaGIbPUQOe9oIJtM=
+
+Name: assets/data/levels/lvl_00113.dat
+SHA1-Digest: 8QAmQosDl96AczvZF78kjThqz68=
+
+Name: assets/data/models/player/textures/skin_blacklight_1.png
+SHA1-Digest: AQb68TJ5Vs4JKHmxcVHB+oCtTxM=
+
+Name: assets/data/text/font_script_00.png
+SHA1-Digest: jp2/nKmAGYz7swjTTyZHlEzO43M=
+
+Name: assets/data/models/player/textures/gloves_7.png
+SHA1-Digest: HPRKQNsVOg+9nq0BBaETY15XEyc=
+
+Name: assets/data/levels/lvl_00024.dat
+SHA1-Digest: xZJwY4cVOZnjb9F+ztmxQTF8awo=
+
+Name: assets/data/levels/lvl_00041.dat
+SHA1-Digest: M/VHEilnmzjBk+YsvhoLtZy+cOA=
+
+Name: assets/data/fe/adverts/advert_arsenal_a.jpg
+SHA1-Digest: Zm1U4bj1cqK0ViHTtkan+WlMq10=
+
+Name: assets/data/levels/lvl_00129.dat
+SHA1-Digest: 7crjjg+bNPAdRJbDsIy40Ybhmhs=
+
+Name: assets/data/fe/kiticon/kiticon_15.png
+SHA1-Digest: rQa1aF/zQ3hiUByFo+0kE+uIrVg=
+
+Name: res/layout/messenger_button_send_white_round.xml
+SHA1-Digest: HosLH1kQrMI3hF6ccWD7+99afjM=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_icon_disabled_light.9.png
+SHA1-Digest: FMoZxbKyy1t4RWJZNFgkkfl6R2I=
+
+Name: assets/data/fe/adverts/advert_juventus13.jpg
+SHA1-Digest: pWgtgUsoe211LxYEP/XmecGh0bU=
+
+Name: assets/data/licensed/kits/mc_1314_3.png
+SHA1-Digest: n4R4GhDjPnNyfwSECBhOEr29+Yc=
+
+Name: assets/data/fe/ui/levels_2.png
+SHA1-Digest: W5p6mAIPq2/2smjFNJd3cwf7+4o=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_icon_pressed_dark.9.png
+SHA1-Digest: 1BuFFGqXKd2oLlGoMWaCcT0oFug=
+
+Name: assets/data/models/player/body/body_0_2.xgm
+SHA1-Digest: fVExcSQ58YmfPtJiVVM9ic3nbrQ=
+
+Name: assets/data/levels/lvl_00039.dat
+SHA1-Digest: ywS+1/fdhV+hu7//zSMvWyhxrQU=
+
+Name: res/layout/main.xml
+SHA1-Digest: jXKRUtRAFAueACIHKYzChsQdm0E=
+
+Name: assets/data/models/player/hair/hair_15_3.xgm
+SHA1-Digest: wK8HlXI/UjYdtZInqOi62aoU1Tg=
+
+Name: assets/data/levels/lvl_00056.dat
+SHA1-Digest: OXXSR7oYW+WFmCVSvxixLHtEbU8=
+
+Name: assets/data/models/player/textures/skin_blacktanned_1.png
+SHA1-Digest: +h46D57xE9H4G3AbNQOk40qE86I=
+
+Name: assets/data/text/font_headline.fnt
+SHA1-Digest: o9RjUKJqm9uly7Jz2w/N8G582AU=
+
+Name: res/drawable-xxhdpi-v4/ic_plusone_medium_off_client.png
+SHA1-Digest: /7bw14nZmssFy3hqySiiFfoRLtE=
+
+Name: assets/data/fe/groups/group_tur_1314.jpg
+SHA1-Digest: SgM/xl3LyfCDcWja8N6mtw55YQo=
+
+Name: res/layout/safe_mode.xml
+SHA1-Digest: af6t+oVJSLOEslIZ8uOK/n+PO5k=
+
+Name: assets/data/fe/ui/exported_f49ae201_00.png
+SHA1-Digest: bbqQnQLAfkfKw+c3FyVg3bV0VrY=
+
+Name: assets/data/fe/groups/group_1002.jpg
+SHA1-Digest: 9HTUUBFfUwR1eokl+WmXWU6E8k8=
+
+Name: assets/data/models/specialfx/rain.png
+SHA1-Digest: hwv2nslNTVTTZMiEEOBriGTMYI0=
+
+Name: res/drawable-mdpi-v4/powered_by_google_dark.png
+SHA1-Digest: SYwxuihJgUaoyjHCQQvZHUzSvgw=
+
+Name: assets/data/models/pitch/grass_00.jpg
+SHA1-Digest: p3CebqhRhHTHYhSwPPfrP6WEREk=
+
+Name: assets/data/models/player/hair/hair_10_1.xgm
+SHA1-Digest: 9rPy1SV/I/41+3ehuIjkxFsBTqQ=
+
+Name: assets/data/levels/lvl_00010.dat
+SHA1-Digest: O8XdXCT2pS/eQssWnXd5ceWCn0c=
+
+Name: res/layout/messenger_button_send_white_large.xml
+SHA1-Digest: OvEMa6wzts/wggwCAzRyZ6VBNcM=
+
+Name: lib/x86/libSCW.so
+SHA1-Digest: DSySKKctI3GLvEip9gmvfACoNuE=
+
+Name: assets/data/text/font_ticket_00.png
+SHA1-Digest: ljUwXPArWvPKWSC3FvpPZSzapj0=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_blue_xout.png
+SHA1-Digest: WjFm0tp4nyOULhL2U3mNcNv66H0=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_blue_bottomnub.png
+SHA1-Digest: CKHzLZgwqxRHlq7CjCoPJAt9oVI=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_text_pressed_light.9.png
+SHA1-Digest: 3Cm8nhJcFA+BRyvYi9o9mdskUFM=
+
+Name: assets/data/levels/lvl_00053.dat
+SHA1-Digest: Ol+GqGMMRWotQ8BSIxcqUm0TfTc=
+
+Name: assets/data/licensed/kits/rm_1213_0.png
+SHA1-Digest: BLiSpgRjXT1jrwjvSTugE63FBZw=
+
+Name: res/drawable/messenger_button_white_bg_round.xml
+SHA1-Digest: 4cnv80y7hE0hLtjGHTD6ulkcswQ=
+
+Name: res/drawable/messenger_button_blue_bg_selector.xml
+SHA1-Digest: C0/2VmpZbH4uEws/UvIi1LvEOzg=
+
+Name: assets/data/models/player/textures/skin_blacklight_2.png
+SHA1-Digest: I8rVRssqZ0VFI0ZsXwMmlnKqZ/Y=
+
+Name: assets/data/fe/kiticon/kiticon_13.png
+SHA1-Digest: FB/0Mf5I1X9J4AFn+Gp0dqOxg2g=
+
+Name: assets/data/audio/crowd.bnk
+SHA1-Digest: 16DmuNzqtlcuwxjSVfDVioTd7Aw=
+
+Name: assets/data/models/player/body/body_1_5.xgm
+SHA1-Digest: 2VcCWBO9LcnB/Kri0cKkJ8MRyN8=
+
+Name: assets/data/fe/groups/group_fr.jpg
+SHA1-Digest: FEm4ofEqtadx56jVlk25wnPCvfM=
+
+Name: assets/data/levels/lvl_00126.dat
+SHA1-Digest: 9LB6U07z7FkYRK3DYKB0Sa/SbkI=
+
+Name: assets/data/levels/lvl_00081.dat
+SHA1-Digest: ccyg7I+1lXjt/wHnjWjoplRPxM4=
+
+Name: assets/data/licensed/logos/logo_ben.png
+SHA1-Digest: t2IuWk3J4FNHBdiYmiE7em8pbEg=
+
+Name: assets/data/fe/adverts/advert_madrid_a.jpg
+SHA1-Digest: OlMzNXSYe6MT0Oh6O+6o0xBkfd8=
+
+Name: assets/data/fe/kiticon/kiticon_8.png
+SHA1-Digest: ShbWPnLds+2pPf1cZRoUEdY9OP8=
+
+Name: assets/data/text/font_script_01.png
+SHA1-Digest: 9aJGw4e4sTy6T7wLN6Ll5vbLEfo=
+
+Name: assets/data/fe/ui/right_arrow.png
+SHA1-Digest: fBwKi0o9WOxQXX+YY22oJWHrYyg=
+
+Name: assets/data/fe/ui/googleplus_signin.png
+SHA1-Digest: W4puWDm4hlGuZ6ODZpMwLOFdbcg=
+
+Name: res/drawable-hdpi-v4/powered_by_google_light.png
+SHA1-Digest: 1p8HkYSQc6asTjUOCQeAiFfr8oU=
+
+Name: assets/data/models/ball/football_diff.png
+SHA1-Digest: 2mbuEskkXjRbYn+/FVhx+KhD+DI=
+
+Name: assets/data/models/ball/ball_0.xgm
+SHA1-Digest: y3IU2CivzD560GMe/9vcrQPDmg4=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_text_disabled_dark.9.png
+SHA1-Digest: 92pHkmawW9x95wDQw6uvTZBRXkQ=
+
+Name: res/drawable-xhdpi-v4/com_facebook_button_like_icon_selected.png
+SHA1-Digest: 9vrWnp1DKsrgj6R4IGYpQU4Q6zQ=
+
+Name: res/drawable-xhdpi-v4/com_facebook_button_send_icon.png
+SHA1-Digest: zJ4kEAhMar8Nl9oB8mVz3IKaFHU=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_text_disabled_dark.9.png
+SHA1-Digest: 8t8fYpBPxPeFuWeBGdYiV/u6+vM=
+
+Name: assets/data/levels/lvl_00110.dat
+SHA1-Digest: HMn8OP0pcR1g4kVGvukIWVqlbEE=
+
+Name: res/drawable-hdpi-v4/messenger_bubble_small_blue.png
+SHA1-Digest: dlt8dpKh7msXYds6qLQN5UM+SIA=
+
+Name: assets/data/models/specialfx/glare.png
+SHA1-Digest: jcTi+lA2Qkk/iufADNBhTLIeS2c=
+
+Name: assets/data/models/player/textures/gloves_6.png
+SHA1-Digest: iBQwDj5NAQ3K/UNjPhnmaJPgbrU=
+
+Name: res/drawable-hdpi-v4/ic_plusone_small_off_client.png
+SHA1-Digest: zYEVoFXucmJpZuzXxsGneYWIlNU=
+
+Name: assets/data/models/pitch/pattern_2.png
+SHA1-Digest: rc0ZbCvGjpfOVKijBtarfPjr+Z8=
+
+Name: assets/data/levels/lvl_00025.dat
+SHA1-Digest: Oa3w4rQZBdzlQq4dlT0qGBk1cJg=
+
+Name: assets/data/models/player/kits/templates/kittemplate_trim_1.png
+SHA1-Digest: 2lQY58DBfTs7alTAIt8WTT8Cqhk=
+
+Name: assets/data/models/specialfx/glare2.png
+SHA1-Digest: zfgF7SWSwMMAe7jsw5kFAb1tmnY=
+
+Name: assets/data/models/corner flag/corner_flag.png
+SHA1-Digest: ETI44GtmcRTZcMrrSEp+1FABcXg=
+
+Name: res/drawable-xxhdpi-v4/scw_icon.png
+SHA1-Digest: mH82XqLGt7JvPLZeu8pUG1/e6gI=
+
+Name: assets/data/levels/lvl_00068.dat
+SHA1-Digest: tYedTjCpzxziQvXUa3ug40nvVHA=
+
+Name: res/drawable-hdpi-v4/common_full_open_on_phone.png
+SHA1-Digest: 1fvo1tQADa6Q6ztee4oAocfHrHo=
+
+Name: assets/data/licensed/kits/mc_1314_0.png
+SHA1-Digest: EYoEIWH7yQMsLT9OuIAxTj/wa1s=
+
+Name: res/layout/messenger_button_send_blue_small.xml
+SHA1-Digest: hb0/7ob4biVtprNP9YdyQ3lO3C0=
+
+Name: assets/data/levels/lvl_00097.dat
+SHA1-Digest: GvrEedSAlywCK6MrmBKKO3/4d4E=
+
+Name: assets/data/models/player/body/body_0_5.xgm
+SHA1-Digest: JAIzx9h6vC6cTnPyTjjd9xYQuSU=
+
+Name: assets/data/levels/lvl_00054.dat
+SHA1-Digest: 5Nl5yXrSULQcTwACVePbmltYa/E=
+
+Name: res/drawable-mdpi-v4/com_facebook_profile_picture_blank_portrait
+ .png
+SHA1-Digest: 9kGOeq/tVClWE7Lz9AgjtukRZnQ=
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_text_disabled_light.9.p
+ ng
+SHA1-Digest: M/AuBUDrasZr5kX0EObwl5+LiN8=
+
+Name: assets/data/models/player/body/body_1_4.xgm
+SHA1-Digest: mj1/fHc1nyMZ6e5Jse5mf6Zo6EA=
+
+Name: assets/data/fe/kiticon/kiticon_12.png
+SHA1-Digest: FsK34kEQhWIeeC4obq5ce3EiTYQ=
+
+Name: assets/data/licensed/kits/rm_1213_1.png
+SHA1-Digest: 3bBpinrocSch0NLSLcHHg+c3x48=
+
+Name: res/drawable-hdpi-v4/com_facebook_close.png
+SHA1-Digest: APOib1/odAKIK8vQvQ7RZF7aOSE=
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_text_focus_light.9.png
+SHA1-Digest: qUes7E1WY2JY7Fd6HKCYNy966/o=
+
+Name: assets/data/levels/lvl_00127.dat
+SHA1-Digest: zEeL8aXETny9Yot6gSDIVnmU7e8=
+
+Name: assets/data/fe/ui/userlevel_back2.png
+SHA1-Digest: ODpjdmn7BJpzBpY/Y2zUcaNlOxk=
+
+Name: assets/data/models/player/hair/hair_14_1.xgm
+SHA1-Digest: zgjlwp5wd8ZB/0/pDXJ8K6mNAlQ=
+
+Name: assets/data/models/goal/net2.pvrx
+SHA1-Digest: 8mn6qYhmxUPxREbPg74/JTrZs5k=
+
+Name: assets/data/fe/groups/group_row.jpg
+SHA1-Digest: dwal62zhxbb67SC/1oq0MV6vwLI=
+
+Name: res/drawable-hdpi-v4/common_ic_googleplayservices.png
+SHA1-Digest: VI4dX5B2Y48SEkB7kbHeKlBvZ4s=
+
+Name: assets/data/fe/ui/exported_2ab4e9b_00.png
+SHA1-Digest: E96Zh55wbFqGFKWg9+/MiMltBYc=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_text_focus_dark.9.png
+SHA1-Digest: 4LnPZ0EIh2yTqhOvCTdrDYEF9vg=
+
+Name: assets/data/fe/groups/envelope_4444.jpg
+SHA1-Digest: MFuu7zV871LirLmoK5veEVyIZY0=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_text_disabled_light.9.pn
+ g
+SHA1-Digest: +qORW9oS7s5/oY5Z1R4KkQ+aJ1g=
+
+Name: res/drawable-xhdpi-v4/powered_by_google_light.png
+SHA1-Digest: 1PCeD4X7eVLdr2+EB4poVTq1PZw=
+
+Name: assets/data/models/player/hair/hair_15_1.xgm
+SHA1-Digest: n3iUweUaaOtwIEmYA1zNolL/fdw=
+
+Name: assets/data/levels/lvl_00082.dat
+SHA1-Digest: 9RfTNRqBQIUs40WDrBRwXWM24GI=
+
+Name: assets/data/models/player/kits/templates/kittemplate_trim_2.png
+SHA1-Digest: X3AQWYony02G8nRAMRh+Ymsze4o=
+
+Name: assets/data/levels/lvl_00111.dat
+SHA1-Digest: TxBrQuGtmQybVTe/APQ+bcd4gBY=
+
+Name: assets/data/fe/groups/group_it_1213.jpg
+SHA1-Digest: RhSP7eIHeuMN0SkN+pmsC4Wrld0=
+
+Name: assets/data/fe/kiticon/kiticon_9.png
+SHA1-Digest: p/VMPUwlJWvyKee/ds3st+GHWts=
+
+Name: assets/data/fe/groups/group_1000.jpg
+SHA1-Digest: 8FfMrtjSkO+U9uwk3e34/xJG8LU=
+
+Name: assets/data/licensed/kits/juve_1213_0.png
+SHA1-Digest: e4ADdArtg3ytuam+ZeJ3V2RdUlA=
+
+Name: assets/data/levels/lvl_00069.dat
+SHA1-Digest: FoPqpHUAfapkf7HJAlgsM2wirTc=
+
+Name: assets/data/levels/lvl_00026.dat
+SHA1-Digest: uqqFiCSL+41U3GS7z7+sLakGnCw=
+
+Name: assets/data/models/specialfx/glare1.png
+SHA1-Digest: Wp4hKZQksA8XK9Plmd3D9HIP43c=
+
+Name: assets/data/models/player/textures/gloves_5.png
+SHA1-Digest: xnsXF9LfL63hBMGYqcJ3w6G+C8s=
+
+Name: assets/data/models/ball/football_spec.png
+SHA1-Digest: QQhav9nO6Kna230gkCWHJAJptik=
+
+Name: assets/data/models/pitch/pattern_1.png
+SHA1-Digest: vpT7HqlxW2pPLC4A6Hac7HldEdI=
+
+Name: assets/data/licensed/logos/logo_cfc.png
+SHA1-Digest: i8/rTx2bRehS05ofwd0qUKqLEpM=
+
+Name: assets/data/models/player/kits/sponsors/sponsor_score.png
+SHA1-Digest: QUVCkgaLOC1N6CgrEbS/YWewoG8=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_black_bottomnub.png
+SHA1-Digest: he4dRICJIQSRqHSi4hNgp4sPlxg=
+
+Name: assets/data/audio/music1.m4a
+SHA1-Digest: oVTYUB7PbIf8lWhCuGBEejHdhms=
+
+Name: assets/data/fe/ui/social_invite.png
+SHA1-Digest: vT0DOu2tJUmTWMXfGwx6q8T14k0=
+
+Name: assets/data/levels/lvl_00011.dat
+SHA1-Digest: TwZpI5mRjNOB25UQW9jvjrmArQU=
+
+Name: assets/data/licensed/kits/mc_1314_1.png
+SHA1-Digest: +sq9KdPPviVD3xT2PM8xwz+zW84=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_icon_focus_dark.9.png
+SHA1-Digest: +W21ZNQRN0oDMKb9p9oNUq/o5as=
+
+Name: classes.dex
+SHA1-Digest: 9Hpw0PPGu41Eag2sXAPkpEBN8Ds=
+
+Name: assets/data/models/player/body/body_0_4.xgm
+SHA1-Digest: at6Hm+mKDPSafp8VH3WKbMJuhMc=
+
+Name: assets/data/levels/lvl_00108.dat
+SHA1-Digest: V1H1cg88SVzQOX9TbJsvuDMml9o=
+
+Name: assets/data/fe/groups/group_5.jpg
+SHA1-Digest: EnVL05snDHYUL/Ind+kkkZqU5q0=
+
+Name: assets/data/fe/groups/group_rtb_eu.jpg
+SHA1-Digest: mlpik+SmUOeFEd2YIq1BeBRUO9k=
+
+Name: assets/data/licensed/kits/ars_1213_2.png
+SHA1-Digest: /GfhuNDd9iCjZomr7YfxTolL558=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_black_background.9.png
+SHA1-Digest: +DxTpyUKpT11iz68MG1Q0iB2EvA=
+
+Name: assets/data/levels/lvl_00019.dat
+SHA1-Digest: FBxf+FxJmmhkxbqixFEAepaK6Ec=
+
+Name: assets/data/levels/lvl_00027.dat
+SHA1-Digest: b5mPzXqezsoyM2+rpuPui6JqSfA=
+
+Name: assets/data/text/font_japanese_02.png
+SHA1-Digest: 9aJGw4e4sTy6T7wLN6Ll5vbLEfo=
+
+Name: assets/data/levels/lvl_00035.dat
+SHA1-Digest: lo97Lk4nl4gZcC7pst4VafsPuBg=
+
+Name: assets/data/models/player/body/body_1_3.xgm
+SHA1-Digest: vMOvJSz8osA42z/ZrIlsI1RdCq0=
+
+Name: assets/data/models/pitch/pattern_4.png
+SHA1-Digest: wZ3Aaq+xZcz/uBzhBX9GWVHn72s=
+
+Name: assets/data/levels/lvl_00116.dat
+SHA1-Digest: eE2wU3ln0BVaRd7CdFfxpsQ1SnQ=
+
+Name: res/drawable-xhdpi-v4/powered_by_google_dark.png
+SHA1-Digest: psVwTFCoE8L/YbYPXiTtAelEWs8=
+
+Name: assets/data/fe/groups/group_1004.jpg
+SHA1-Digest: F9jDg883QvTRN8so4thSUbKVYqs=
+
+Name: assets/data/x_win/scw_config.dat
+SHA1-Digest: TgFMuqorHduMcGtWEPKNDlOskxA=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_black_xout.png
+SHA1-Digest: GRVPhQjnqMlZsnYF1YFKphQHJm0=
+
+Name: res/layout/messenger_button_send_blue_round.xml
+SHA1-Digest: YlGmjC9GhYyrnjvwVEiiEQHZMu4=
+
+Name: assets/data/models/player/kits/templates/kittemplate_mask_vband.
+ png
+SHA1-Digest: migEypVuum58RWLtYVCmj/Xa1mQ=
+
+Name: assets/data/levels/lvl_00124.dat
+SHA1-Digest: zTqzKuiruASWDu4elkuVgX7AKCA=
+
+Name: assets/data/licensed/logos/logo_juve.png
+SHA1-Digest: Xe+dJleaDSIaaG11FQizy0xRhdU=
+
+Name: assets/data/models/player/hair/hair_9_2.xgm
+SHA1-Digest: wpg3bugRGubrlWwDpJ0FCQNHXuE=
+
+Name: assets/data/levels/lvl_00051.dat
+SHA1-Digest: Qsk6sz7sThRd7LlZBUoWtgPrDOg=
+
+Name: assets/data/models/player/hair/hair_8_5.xgm
+SHA1-Digest: MujfuJfVtLHVnn+R1MX+1/c9ILE=
+
+Name: assets/data/models/player/head/head_2_1.xgm
+SHA1-Digest: lUMcqOdK/QhNSEe0KZRD0wscM2U=
+
+Name: res/drawable-mdpi-v4/powered_by_google_light.png
+SHA1-Digest: ZTHLPZe63ATwVGAlXju4hnecsME=
+
+Name: assets/data/models/player/textures/gloves_4.png
+SHA1-Digest: F+9FjcV0VQ07tfJ9L8CvybGuuMg=
+
+Name: assets/data/levels/lvl_00132.dat
+SHA1-Digest: ScUjO0uOEZcI81gITGHGbUSknB0=
+
+Name: assets/data/models/player/textures/facialhair_stubble.png
+SHA1-Digest: rUm39TzE1zjZrW9aXHVq9q6zKLc=
+
+Name: assets/data/models/player/head/head_1_4.xgm
+SHA1-Digest: sBgpO6OxErsN8V2iaCBlxcctrXo=
+
+Name: assets/data/models/player/textures/skin_whitetanned_0.png
+SHA1-Digest: KLmr3VFCMkZYLy0OLEyji+SWwCw=
+
+Name: assets/data/models/player/kits/sponsors/kitmaker_ftg_1.png
+SHA1-Digest: gdECFqpOwlsprOyy8hQGlRAu7Fs=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_black_bottomnub.png
+SHA1-Digest: KlhlPq9cEDac9rtf0YM03Bb5OUU=
+
+Name: assets/data/fe/adverts/advert_chelsea_a.jpg
+SHA1-Digest: ut8vkQU3RfUHR4vF2D3nDDLuOGo=
+
+Name: resources.arsc
+SHA1-Digest: Pzx7pRtNdsjI6B+HPlmXkfyLI80=
+
+Name: assets/data/models/player/kits/templates/kittemplate_mask_stripe
+ s.png
+SHA1-Digest: DZ0tN+L+N8ZqVtDtcLl+6QRqa1Q=
+
+Name: assets/data/fe/ui/box_shadow.png
+SHA1-Digest: sTM3XaNtGF7gH3qHGzICjvOstxQ=
+
+Name: res/color/common_signin_btn_text_light.xml
+SHA1-Digest: OKcP7W0TkoDorTVfmzwBr6Af0Hw=
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_icon_pressed_light.9.pn
+ g
+SHA1-Digest: ZKYQRM+6FnZ8NFfqxj2cRG8euKk=
+
+Name: assets/data/models/player/hair/hair_11_3.xgm
+SHA1-Digest: TlFgBLinZUKnt6pRJEVHxTBbxMI=
+
+Name: res/drawable-ldpi-v4/scw_icon.png
+SHA1-Digest: RMANEgAzuU74y3lJdjfUgtYEWrE=
+
+Name: assets/data/fe/groups/group_eu.jpg
+SHA1-Digest: a+OKo3RezEq+erPuTolDiChD7/Y=
+
+Name: assets/WP8/tiles/IconicTileMediumLarge.png
+SHA1-Digest: oypCnm+O7XtOuJ6jP2qesEuzSDQ=
+
+Name: res/drawable-mdpi-v4/messenger_button_send_round_shadow.png
+SHA1-Digest: 1629PLaxhnDGY/iTKNeTXK/jRho=
+
+Name: assets/data/fe/ui/facebook_signedin.png
+SHA1-Digest: +FnyBEUECSEO7PeyKUoYfa8Wzw4=
+
+Name: assets/data/fe/groups/group_eu_1314.jpg
+SHA1-Digest: 8M6O8MEOeVTCYMAEjm7MlabmwmA=
+
+Name: assets/data/levels/lvl_00140.dat
+SHA1-Digest: HwAQ/nuE3/PKw7kr2chAtLOtLVg=
+
+Name: assets/data/models/player/textures/boots_1.png
+SHA1-Digest: TGTroN7U8QWjl2jXAAa23y7V9QE=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_text_disabled_focus_dark.
+ 9.png
+SHA1-Digest: pt2sGm+R9IKa/yNYVOguoJ1i7qI=
+
+Name: assets/data/x_ios/scw_config.dat
+SHA1-Digest: /00CeMVuAqwqGa7xlV+slaNvHvU=
+
+Name: assets/data/fe/adverts/advert_juventus13_a.jpg
+SHA1-Digest: 5qs+1VO7sYffzvxSrW5uxby1ea8=
+
+Name: assets/data/models/player/hair/hair_12_1.xgm
+SHA1-Digest: 05ThUtHt83OZwE8meKO+arolnGc=
+
+Name: assets/data/licensed/kits/juve_1314_0.png
+SHA1-Digest: 84XGoPyGOKx2TWYOMHOBRwtnIpQ=
+
+Name: assets/data/models/player/hair/hair_3_5.xgm
+SHA1-Digest: TYF744R+JP4jg0KrZ5D+SvLv6Ys=
+
+Name: assets/data/audio/music0.m4a
+SHA1-Digest: NN/WXoIPfaQ1pzD/KONQmDMFkKs=
+
+Name: assets/data/models/player/textures/facialhair_goatee.png
+SHA1-Digest: d+0klrqUUVFdHQPMYWK1vo1T2CM=
+
+Name: assets/data/models/player/hair/hair_4_3.xgm
+SHA1-Digest: cC9Zei+Apu540mwOOcRTpzihFag=
+
+Name: assets/data/licensed/logos/logo_ars.png
+SHA1-Digest: YRSPhVxlFwWB71EK5Wqj/H3jd3c=
+
+Name: assets/data/fe/ui/google_plus.png
+SHA1-Digest: IlNSqiqr/CyzhJXVIKzcZ3hOPII=
+
+Name: assets/data/models/pitch/pattern_3.png
+SHA1-Digest: 6cNfAyZcM9BRVwAi+00xn3GynTM=
+
+Name: assets/data/fe/groups/group_rotw_1314_1.jpg
+SHA1-Digest: IaEYaKtl7QjNiWTDVi4UPiGf4Yk=
+
+Name: assets/data/levels/lvl_00117.dat
+SHA1-Digest: z+qRxVS+GYH8/a2Mxs2ElzmlsKM=
+
+Name: assets/data/levels/lvl_00125.dat
+SHA1-Digest: V7bSIrzVCJLHu03CPVvXhZkJgCw=
+
+Name: assets/data/models/player/body/body_1_2.xgm
+SHA1-Digest: 7cquUWurVlT6i/fRBi3Y/h/ovlk=
+
+Name: assets/data/text/font_japanese_01.png
+SHA1-Digest: stWyzBJXvvjHrum5NXWv/P9svhM=
+
+Name: assets/data/levels/lvl_00028.dat
+SHA1-Digest: t3aSIpR/mwuiuys40FtzvOOKsXU=
+
+Name: assets/data/fe/groups/group_wc_bra14.jpg
+SHA1-Digest: 17krV5If6k3UVNfQ4HPoNxfwGtw=
+
+Name: assets/data/levels/lvl_00052.dat
+SHA1-Digest: rJ3xWWXfyNB/lsdHV9BioCwfwOo=
+
+Name: assets/data/models/goal/net0.pvrx
+SHA1-Digest: PIupGmv9voyrPzF0YaTKB2INC7o=
+
+Name: assets/data/levels/lvl_00141.dat
+SHA1-Digest: 2r5uqwVBDahDrCqqYVED73bhuD0=
+
+Name: assets/data/fe/groups/group_6.jpg
+SHA1-Digest: T72ilI8kSIjbsX1Q62CPml2hI50=
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_icon_disabled_light.9.p
+ ng
+SHA1-Digest: Jo7euj4LvkDv54RWdIWxYYLnMbg=
+
+Name: assets/data/levels/lvl_00107.dat
+SHA1-Digest: HIFd5Ckg5PNGRpcXpgo8TRh95oo=
+
+Name: assets/data/levels/lvl_00018.dat
+SHA1-Digest: fUlMIemOT6DYaYZf7i5/jbfGtzc=
+
+Name: assets/data/levels/lvl_00034.dat
+SHA1-Digest: KyFoeLNMtWlBSHSXgorIV9WVTHE=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_text_disabled_focus_light
+ .9.png
+SHA1-Digest: pt2sGm+R9IKa/yNYVOguoJ1i7qI=
+
+Name: assets/data/levels/lvl_00131.dat
+SHA1-Digest: 28MCoAVG85mk8DWs4LX5GPLDpjk=
+
+Name: assets/data/models/player/textures/skin_whitetanned_1.png
+SHA1-Digest: FDpF2vWEaszqUT6AS6/G67iyk+E=
+
+Name: assets/data/models/player/hair/hair_8_4.xgm
+SHA1-Digest: R5m636FK9qk4a1HaV9eLxbCAHxs=
+
+Name: assets/data/models/player/hair/hair_9_3.xgm
+SHA1-Digest: CiDJuJUyidgo8Sx+KZZuljayIVc=
+
+Name: assets/data/levels/lvl_00089.dat
+SHA1-Digest: RpgsN2Dht6NJrsbx08JCQutgaAw=
+
+Name: res/drawable/com_facebook_button_like_background.xml
+SHA1-Digest: 80AcD3k6av0KP+GuXBHg59s/Uck=
+
+Name: assets/data/models/player/textures/gloves_3.png
+SHA1-Digest: BDD6TM4h9chFAiHnQH8zj8BL1Lg=
+
+Name: assets/data/flags.pak
+SHA1-Digest: wCWervoZHDQI5CgZHhhTlgUYOuo=
+
+Name: assets/data/models/player/kits/sponsors/kitmaker_ftg_0.png
+SHA1-Digest: K7G8QA4NMz55a9xdkdw9c6dAiec=
+
+Name: assets/data/models/player/head/head_1_5.xgm
+SHA1-Digest: 3BGevmtNEfDC0n+exRUYIlvLWNo=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_blue_xout.png
+SHA1-Digest: TC+NkOcwahA1AJHprbLOuITSC8s=
+
+Name: assets/data/fe/groups/group_en_1213.jpg
+SHA1-Digest: NiQDo4NfRyjS0ts/jY95mcWlweE=
+
+Name: res/drawable-hdpi-v4/messenger_bubble_small_white.png
+SHA1-Digest: svzhipssL8eSFN51GCmxa+Ns6pM=
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_icon_normal_dark.9.png
+SHA1-Digest: D3OTzMV535uT6sXCK160AaIEUdI=
+
+Name: assets/data/models/player/kits/templates/kittemplate_mask_gradie
+ nt2.png
+SHA1-Digest: QGdBjVcGHLX/jGPUw3BC4lISKTg=
+
+Name: res/drawable-xxxhdpi-v4/scw_icon.png
+SHA1-Digest: cst1yqqwteDlKDMJN/+DKTHRiqk=
+
+Name: assets/data/models/player/kits/templates/kittemplate_mask_topdia
+ gonal.png
+SHA1-Digest: TSK+pqBOMu4e5iTjeEIfnqScMQo=
+
+Name: assets/data/models/player/hair/hair_11_2.xgm
+SHA1-Digest: 101yM718omDtn8PwYZuw4ICSspw=
+
+Name: assets/data/levels/lvl_00099.dat
+SHA1-Digest: v+kwjRGEcM/gEWiQdqD9kQeXQLo=
+
+Name: assets/data/models/player/hair/hair_12_2.xgm
+SHA1-Digest: c8dCsl/NAgA2R2YlbpBYtJ7U9NY=
+
+Name: assets/data/models/player/hair/hair_4_2.xgm
+SHA1-Digest: xUjAd/uOt3egulrDdB5Im/Wqi9k=
+
+Name: assets/data/models/goal/goal_frame.xgm
+SHA1-Digest: tvpGiM6iDLyimyRiV3P2g0Y7NRs=
+
+Name: assets/data/models/player/kits/templates/kittemplate_trim_0.png
+SHA1-Digest: +mSJLmK2240kr88uhKTivmQzm04=
+
+Name: assets/data/fe/groups/group_rtb_rotw.jpg
+SHA1-Digest: wVtuXtHf5FVYM34BkPaAfd5d8Vw=
+
+Name: assets/data/licensed/kits/juve_1314_1.png
+SHA1-Digest: kgjPaZL35sWyWwLMpJ+d99S5YCY=
+
+Name: assets/data/models/player/textures/boots_0.png
+SHA1-Digest: UEb7hDVeay9agxSgLqXzYpB3mJw=
+
+Name: res/layout/safe_mode_confirm.xml
+SHA1-Digest: BeTTmnzb1Dc/6IbneyGMNumBVXI=
+
+Name: assets/data/levels/lvl_00045.dat
+SHA1-Digest: ihvsliIy7tuHzYc0qOt1N8PYeDU=
+
+Name: assets/data/levels/lvl_00088.dat
+SHA1-Digest: I1ooOqxWbRxH57JG4Y+49M3QOmI=
+
+Name: assets/data/models/player/hair/hair_5_1.xgm
+SHA1-Digest: PKYTfzjUERljt+s+C3hQnbrtVTs=
+
+Name: assets/data/fe/groups/group_1006.jpg
+SHA1-Digest: 6Y47iMwI16ZdT94oY5AhAFZqpTQ=
+
+Name: assets/data/licensed/kits/cfc_1314_0.png
+SHA1-Digest: ofBxCxENoJ4bsYmxGKyeNdfSwRI=
+
+Name: assets/data/licensed/logos/logo_rm.png
+SHA1-Digest: Vbzxn5FVz9iDHBEXAxZpQT3vY4Y=
+
+Name: assets/data/models/player/textures/gloves_2.png
+SHA1-Digest: +jjBV8xRVXJ5B3KUMpxI7/+G9NI=
+
+Name: res/raw/gtm_analytics
+SHA1-Digest: z4lph6xlv9ztpVWW3QM9h7QjqS0=
+
+Name: assets/data/levels/lvl_00037.dat
+SHA1-Digest: ooLln4udzYyoVVAY2hy8r/qV2Zs=
+
+Name: assets/data/levels/lvl_00142.dat
+SHA1-Digest: H4rTUifbve3daog58WCM/5gDu4U=
+
+Name: assets/data/models/player/head/head_1_2.xgm
+SHA1-Digest: Qyw729ZvE55Bo2LrwFvC28VIRX0=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_icon_pressed_light.9.png
+SHA1-Digest: LewhoID0LjtBYVPp7OCVxcpi4Ls=
+
+Name: assets/data/fe/ui/userlevel9.png
+SHA1-Digest: djKkyLAol1NO+jJpUOQH5Lvai5c=
+
+Name: assets/data/models/sky/sky_day.jpg
+SHA1-Digest: ilKWU8P816GYW3SkDaY/8PHspYM=
+
+Name: assets/data/models/pitch/mud.png
+SHA1-Digest: jqp188g0l230X5fVD6xnwzraP4E=
+
+Name: assets/data/models/player/hair/hair_8_3.xgm
+SHA1-Digest: 92A/X+ql2mlF4BMK6rfgFIcfAVo=
+
+Name: assets/data/models/player/hair/hair_15_4.xgm
+SHA1-Digest: dWbI5x10wMbjWcf/G4+Yst9yOac=
+
+Name: res/drawable-xxhdpi-v4/powered_by_google_light.png
+SHA1-Digest: i1ZTqep+pgKdIhB18Xwu3c7KrFI=
+
+Name: assets/data/models/pitch/pattern_6.png
+SHA1-Digest: /bYRxvtMAMkc/8QCchIfcuCjRy4=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_black_bottomnub.png
+SHA1-Digest: Yv03+LhA+UZt+z7csDqgVvySQdY=
+
+Name: assets/data/levels/lvl_00114.dat
+SHA1-Digest: GPFHqLg/KelWOoNEfq1aDqvtckk=
+
+Name: assets/data/text/shirtnumber_2_00.png
+SHA1-Digest: fGIgPz4vtn7F0GIW+wXSHWbvRp4=
+
+Name: assets/data/models/player/textures/facialhair_chops.png
+SHA1-Digest: k5GnLhaQleNzoqLT1MHUVQqE7E8=
+
+Name: assets/data/levels/lvl_00017.dat
+SHA1-Digest: Yut4GJZmTTc/5DQ5NkdcBgx3W8o=
+
+Name: assets/data/levels/lvl_00130.dat
+SHA1-Digest: Jzn0uyOmJk9W107WbvfCgvrPhbA=
+
+Name: res/color/wallet_secondary_text_holo_dark.xml
+SHA1-Digest: e6Hf3fVcstXlQu40CrRoEGqWQFQ=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_blue_bottomnub.png
+SHA1-Digest: EQjyUui+aWxwq+rwMQeRNG8lJd0=
+
+Name: assets/data/levels/lvl_00029.dat
+SHA1-Digest: nJWk/dTEQ9SY4QBG4M2RbVMaAlU=
+
+Name: assets/data/text/font_japanese_00.png
+SHA1-Digest: iEMZF7vPecEkPYG0qHuVN4tH0VE=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_icon_normal_dark.9.png
+SHA1-Digest: 2zGuWTNe/mXuDfUEMVNWpRpYsB4=
+
+Name: assets/data/models/player/kits/templates/kittemplate_mask_sides.
+ png
+SHA1-Digest: EeNuXWChqY8dHOVtbPgnxq/lU+Q=
+
+Name: res/drawable-xxhdpi-v4/com_facebook_button_send_icon.png
+SHA1-Digest: hL1jH2kJk5LPzyJ5nH0e37k6+f8=
+
+Name: assets/data/fe/ui/box_shadow_small.png
+SHA1-Digest: HafvH/PJqU31ZPdfRdYpKBvfJRA=
+
+Name: assets/data/fe/feats/fe_feat_bronze.png
+SHA1-Digest: mV+eksUQfBzFeub4GOSFYrczuYk=
+
+Name: assets/data/fe/adverts/advert_benfica_a.jpg
+SHA1-Digest: B9g0Ylbg7S+KbaDUw8BkXN+MGOA=
+
+Name: assets/data/models/player/hair/hair_10_5.xgm
+SHA1-Digest: m4TSYlxUcJjy8I+5SRZvymq7MJk=
+
+Name: assets/data/models/player/hair/hair_4_1.xgm
+SHA1-Digest: wjpXrHZOUgQrNO9WicoIqaL7ukI=
+
+Name: res/drawable-xhdpi-v4/ic_plusone_small_off_client.png
+SHA1-Digest: vBwm0ihe3tJu932F0b7IvAec1Ho=
+
+Name: assets/data/levels/lvl_00123.dat
+SHA1-Digest: +Y0sHoft6ICSnil0fC7VcvVx79k=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_text_focus_dark.9.png
+SHA1-Digest: PqTpPBDW7Mw+tiTo97Mdprm+VVU=
+
+Name: assets/data/licensed/kits/juve_1314_2.png
+SHA1-Digest: AcPOFE3MjH6Z13ml8VmkxBXAXBc=
+
+Name: assets/data/models/player/hair/hair_12_3.xgm
+SHA1-Digest: bO/6m2s/8kCNkspnNPcn+G+5Fow=
+
+Name: assets/data/fe/groups/group_1003.jpg
+SHA1-Digest: wmh/9NEnk53Q5v1cTjUnGYnAPJs=
+
+Name: assets/data/models/player/hair/hair_11_5.xgm
+SHA1-Digest: 8TgPtJPGTzcvow7yUHYKyhTL3E8=
+
+Name: assets/data/models/player/kits/templates/kittemplate_mask_hoops.
+ png
+SHA1-Digest: Am2CqoL8hYnmKQEbvu8PAC64ao8=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_text_normal_light.9.png
+SHA1-Digest: Wl0x3/PQYrRDwagaXHH4f7mABgs=
+
+Name: assets/data/models/player/textures/skin_blacktanned_2.png
+SHA1-Digest: WASK8pyE0D1iDIlrgtTC2ofwttc=
+
+Name: assets/data/models/player/body/body_1_1.xgm
+SHA1-Digest: 9avH01BcqqTp+sQEl9+eLpZ6wEU=
+
+Name: assets/data/levels/lvl_00042.dat
+SHA1-Digest: /Q18X2eBWqtwtW2KQF/ifnV3zzg=
+
+Name: assets/data/fe/keyboard/keyboard.atlas
+SHA1-Digest: jHpsG8w4Y7cjOLtOoqmt5VGx6tU=
+
+Name: assets/data/levels/lvl_00070.dat
+SHA1-Digest: Io1ZU22fmRxCRgjyLBScERL9K9U=
+
+Name: assets/data/levels/lvl_00036.dat
+SHA1-Digest: PEP+SXJsXL8afqDVDUgQ55/wCg0=
+
+Name: res/drawable-xxhdpi-v4/ic_plusone_tall_off_client.png
+SHA1-Digest: Zpm+uanjIZounXjdWPevociI0a8=
+
+Name: assets/data/licensed/kits/cfc_1314_1.png
+SHA1-Digest: BliNkBpwF0q5LPNFQmmGdtY6GAw=
+
+Name: assets/data/fe/groups/group_1005.jpg
+SHA1-Digest: ulnqTZExJYq+T9dh957Z8e9jYxc=
+
+Name: assets/data/models/player/hair/hair_8_2.xgm
+SHA1-Digest: Ah3pajRxq5q9QXl9nL6NWAvsJXc=
+
+Name: assets/data/models/player/textures/gloves_1.png
+SHA1-Digest: 1IosbFkjD/6i7hV4TlzqkbPnZc8=
+
+Name: assets/data/levels/lvl_00087.dat
+SHA1-Digest: PvK2DqoZsXBjzNBTg0gIaE9CMfk=
+
+Name: assets/data/models/player/hair/hair_15_5.xgm
+SHA1-Digest: hWcZcjNTWEgkqZUe2ocx6x+bK78=
+
+Name: assets/data/models/player/hair/hair_9_1.xgm
+SHA1-Digest: PJMOLzqspPDVxXt8Ba79QZ7zoJQ=
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_text_focus_dark.9.png
+SHA1-Digest: qdpVIcOeVOJG3xTaI3TbVDJS/j8=
+
+Name: res/drawable-hdpi-v4/com_facebook_button_icon.png
+SHA1-Digest: ++sOw/916EgdnS4iNxu5GVStnL8=
+
+Name: assets/data/levels/lvl_00079.dat
+SHA1-Digest: rKYeI1O4jKT+cwP79EHuhA/XkwY=
+
+Name: assets/data/fe/groups/group_default.jpg
+SHA1-Digest: 8/zyDN3MCmtQllGWFs8BoqHlv4A=
+
+Name: assets/data/levels/lvl_00044.dat
+SHA1-Digest: C268BEFykramZVVN5ZZwL7jIbk8=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_black_topnub.png
+SHA1-Digest: yY8/t0s+QXhpJiUSW/BkWQiYs6A=
+
+Name: assets/data/models/player/head/head_1_3.xgm
+SHA1-Digest: uZ75j34Vmd7gwAJZnPWFmh3SvYc=
+
+Name: assets/data/fe/adverts/advert_mancity_a.jpg
+SHA1-Digest: DOBxi+NFy0BEMnSjZxtrNH6nfl8=
+
+Name: res/drawable/messenger_button_blue_bg_round.xml
+SHA1-Digest: Wusy9PEylMGyb+T79nQfIOp7LOs=
+
+Name: assets/data/fe/ui/pagebg.png
+SHA1-Digest: lH6NZ8hjpe77zsr1TqJawrusJ10=
+
+Name: assets/data/fe/ui/userlevel8.png
+SHA1-Digest: nlXx63Y0jwpO34uWy8LxW5GHC/4=
+
+Name: assets/data/levels/lvl_00115.dat
+SHA1-Digest: 6IcWKU4bv2Mg/XRsMxlSlJCEH4U=
+
+Name: assets/data/models/pitch/pattern_5.png
+SHA1-Digest: 9D1w2llsjSHLBfpFrp/CTSVYCIQ=
+
+Name: res/drawable/messenger_button_white_bg_selector.xml
+SHA1-Digest: +nNKft6aQcJmQNTaHLQtIPyeMFM=
+
+Name: assets/data/levels/lvl_00143.dat
+SHA1-Digest: tG/wW2EoLSCVkoET4AOySxSWRk0=
+
+Name: assets/data/levels/lvl_00050.dat
+SHA1-Digest: U3ny7OkpIjO4ZAP4Bo419ttvPiQ=
+
+Name: assets/data/models/pitch/grass_detail_00.png
+SHA1-Digest: hkzr6/xYZgGOT4pRkKpV1qVVVuA=
+
+Name: assets/data/models/player/head/head_2_2.xgm
+SHA1-Digest: ivSDiAefM/7QN67GIX/lqMPd4jk=
+
+Name: res/drawable-mdpi-v4/messenger_bubble_large_blue.png
+SHA1-Digest: cCqQ+E8Oc4roWbYN8uFIvKWNqNU=
+
+Name: assets/data/fe/ui/common.atlas
+SHA1-Digest: NZW1xtogI6ihP70GQmpYLaXWk1U=
+
+Name: assets/data/levels/lvl_00016.dat
+SHA1-Digest: JXyKxCELy5jEFCU4l+0idQHvwak=
+
+Name: assets/data/x_android/scw_config.dat
+SHA1-Digest: kL6qsDONBLp5cDjMQmbkW/CsdeM=
+
+Name: assets/data/levels/lvl_00109.dat
+SHA1-Digest: Ov/eF+kLppd15QuA1pj9HdrQDjg=
+
+Name: assets/data/models/player/kits/templates/kit_shading_multiply.pn
+ g
+SHA1-Digest: W08uA0rkSeQ369vdJH8gCwErePs=
+
+Name: assets/data/models/player/head/head_2_3.xgm
+SHA1-Digest: 5wBgejvdnyjn/kDHSJ57MiAlN0w=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_text_disabled_focus_light
+ .9.png
+SHA1-Digest: r5BaJcm8YInShTypnaU/gf6UKTQ=
+
+Name: res/drawable-tvdpi-v4/ic_plusone_small_off_client.png
+SHA1-Digest: oJkL4xtlN87pNrCzPgueqqvY2nU=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_text_normal_dark.9.png
+SHA1-Digest: m3YAtUmXDcAGXG5Zyr9q08Mbs2Q=
+
+Name: assets/data/models/player/kits/templates/kittemplate_mask_sleeve
+ s.png
+SHA1-Digest: FPzBMy2OSGpQ2Q8+XnaCe87HxlY=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_icon_focus_dark.9.png
+SHA1-Digest: WDwqcy6yDbnca5VTvWWktckJuL4=
+
+Name: assets/data/models/specialfx/lensflare.png
+SHA1-Digest: j82z+nTp78svKCjlbF4kn6U696c=
+
+Name: assets/data/models/player/hair/hair_10_4.xgm
+SHA1-Digest: OjfA53pLpOHbSZTrb3Z1wxFiC58=
+
+Name: assets/data/models/pitch/line.png
+SHA1-Digest: FG9Zbtj5rPBPPZ41eapG5bj7FPs=
+
+Name: assets/data/text/scw_lang.xlc
+SHA1-Digest: 1VIBWX+Ljv7/g6JmIa0B9Uw/StQ=
+
+Name: res/drawable-xhdpi-v4/messenger_button_send_round_shadow.png
+SHA1-Digest: OgMWIfhbRlgad9ljLvLj3ic47yE=
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_text_pressed_light.9.pn
+ g
+SHA1-Digest: MNi9MV8wCkdDwmYH6J7+SbIAI1k=
+
+Name: assets/data/levels/lvl_00009.dat
+SHA1-Digest: liWNjUn+vYEOKB3gkIlfwDpEayI=
+
+Name: assets/data/models/player/textures/hair_all.png
+SHA1-Digest: AECi3kDLCozJQM8iXujeoT0j+ZE=
+
+Name: assets/data/models/specialfx/stewards.png
+SHA1-Digest: I1DC/6gnBDmx+pPlPOXsLOnyXWI=
+
+Name: assets/data/levels/lvl_00000.dat
+SHA1-Digest: G8ynCeYal9tnp0aae7jSsd028Bs=
+
+Name: assets/data/levels/lvl_00043.dat
+SHA1-Digest: HKjj0oTVE0soCK7anJw69VNfkMM=
+
+Name: assets/data/models/player/hair/hair_11_4.xgm
+SHA1-Digest: Mii1x6aN6PviE5phvj7o133Pn2s=
+
+Name: assets/data/models/player/textures/skin_asian_0.png
+SHA1-Digest: OtrVvpK76vJoh4ZCz7bRO+OqFZo=
+
+Name: res/drawable-xxhdpi-v4/messenger_bubble_small_blue.png
+SHA1-Digest: 0X6PA82su8BHRW2qPqpnYiM3hXM=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_icon_pressed_dark.9.png
+SHA1-Digest: 3WOChYu3Ms2kyEHXijAnPBxAgRA=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_icon_disabled_focus_light
+ .9.png
+SHA1-Digest: CLs5FbiMwb7vIKZyvZ2iE6odMZs=
+
+Name: assets/data/levels/lvl_00122.dat
+SHA1-Digest: WsTS2ktiRvIzNrYgXnTHtiFN+J0=
+
+Name: res/drawable-mdpi-v4/ic_plusone_medium_off_client.png
+SHA1-Digest: W063SlyrzTvVLq8T+B8TBmOdWCk=
+
+Name: res/drawable-xhdpi-v4/com_facebook_button_icon.png
+SHA1-Digest: NGY0vczL+gmSadSmWZVch+0t7C0=
+
+Name: assets/data/levels/lvl_00071.dat
+SHA1-Digest: f8d2WY0H0r8ffRJk2i1xgfMlnXw=
+
+Name: res/drawable-tvdpi-v4/ic_plusone_tall_off_client.png
+SHA1-Digest: 5DJcJTVQZ/5EfOcHn52XOrGisZk=
+
+Name: assets/data/fe/ui/userlevel0.png
+SHA1-Digest: O6MUr6MkbvnGNmiSJRlXXucjDu0=
+
+Name: assets/data/fe/ui/box_chat_pointer.png
+SHA1-Digest: OeTC8nW/HvPag9qGAZJUL7CLZsw=
+
+Name: assets/data/fe/groups/group_int.jpg
+SHA1-Digest: M9dV84dhcXUPrStIQuNyRbgvclE=
+
+Name: assets/data/fe/groups/group_1008.jpg
+SHA1-Digest: OeRp3EDKWYZsXnUSP1V+kyftDec=
+
+Name: assets/data/models/player/hair/hair_5_3.xgm
+SHA1-Digest: 5d3BLEV7X2sGyjhbvurmsSWt3HU=
+
+Name: assets/data/levels/lvl_00078.dat
+SHA1-Digest: z9NTuEQ6nV24zOSGt1dAX3vwUf0=
+
+Name: assets/data/levels/lvl_00047.dat
+SHA1-Digest: 0Ib5nwjskJj8AsCvTZLsn4hEm3k=
+
+Name: assets/data/models/player/textures/boots_5.png
+SHA1-Digest: O2LLOE79J3lgVlbaU1HRFstNs6k=
+
+Name: assets/data/models/pitch/pitch_gravel.jpg
+SHA1-Digest: LZOFrrnD/vZ2SHvwLN07n40Y86E=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_text_disabled_light.9.png
+SHA1-Digest: 92pHkmawW9x95wDQw6uvTZBRXkQ=
+
+Name: assets/data/fe/kiticon/kiticon_2.png
+SHA1-Digest: o2y2UAxA1Te0f/O5yYZYBKJyUB8=
+
+Name: assets/data/fe/ui/userlevel7.png
+SHA1-Digest: Ok7SfdJrFR8LogISxY/c3HYKAgk=
+
+Name: res/drawable-xhdpi-v4/ic_plusone_standard_off_client.png
+SHA1-Digest: srU1La0aKxKcB1CLvKiSYa09NHU=
+
+Name: assets/data/models/player/textures/kit_specular.png
+SHA1-Digest: Gd7FRmbfP90xQ4gIwMcieS7nlQQ=
+
+Name: res/drawable-mdpi-v4/com_facebook_button_icon.png
+SHA1-Digest: dXnEKr4KU5992xWhw0vc4vtFQF4=
+
+Name: assets/data/levels/lvl_00104.dat
+SHA1-Digest: WswGibjAsD+hK021XK5z4qf0H2w=
+
+Name: assets/data/fe/groups/group_es_1314.jpg
+SHA1-Digest: uykSW7qAcCcY7/xFrVFINMCj/Lk=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_text_disabled_focus_ligh
+ t.9.png
+SHA1-Digest: R0rCQap54Xf4ElOYS7zj9TUQB6s=
+
+Name: assets/data/fe/hud/hud.atlas
+SHA1-Digest: hdRp+qPxoHgLN03vzCNBB/WnJa0=
+
+Name: assets/data/models/player/hair/hair_2_5.xgm
+SHA1-Digest: c/3orFGOB5rnjzLf9OoB6aq3i+A=
+
+Name: assets/data/levels/lvl_00121.dat
+SHA1-Digest: HpxOiceosv+2uVF4EExTkj4UhP8=
+
+Name: assets/data/x_win/levels.dat
+SHA1-Digest: junkZJPYagr5oVLl+IPC7WXOTgg=
+
+Name: assets/data/models/player/head/head_2_4.xgm
+SHA1-Digest: b4xRFfLeGAb/IX6/p0ah1X4LwL4=
+
+Name: assets/data/fe/groups/group_1.jpg
+SHA1-Digest: fXBSGAkDUiOgxvCLVsBrfq/vAg8=
+
+Name: assets/data/levels/lvl_00031.dat
+SHA1-Digest: PPHy/i11xdOOiuQtBNwMEYo8Jhc=
+
+Name: assets/data/models/player/hair/hair_9_5.xgm
+SHA1-Digest: oEq3CxvlX0lopc3Yawqgbpl8rMY=
+
+Name: assets/data/audio/commentary.bnk
+SHA1-Digest: uz+hUQELg2/egKaL1INX4hkqV08=
+
+Name: assets/data/fe/ui/photo6.jpg
+SHA1-Digest: Lg04bX8W3gwToH2T7m1CalYf/n8=
+
+Name: assets/data/levels/lvl_00119.dat
+SHA1-Digest: CfJFW90OgntyuGdxUkzBMdckygY=
+
+Name: assets/data/licensed/kits/acm_1213_2.png
+SHA1-Digest: HgOOzvndSO+stFYRd9k82PDREQ8=
+
+Name: assets/data/levels/lvl_00136.dat
+SHA1-Digest: 0aqLK9J5tAl23sJyBkqXyLlPvjs=
+
+Name: assets/data/models/player/kits/templates/kittemplate_mask_hband.
+ png
+SHA1-Digest: Fii+Xok01/udM2QvR7ZWbXF0XxE=
+
+Name: assets/data/models/player/hair/hair_7_4.xgm
+SHA1-Digest: l+PviNx0+bHT0MKKBie9mG5LZ20=
+
+Name: assets/data/levels/lvl_00008.dat
+SHA1-Digest: 3SWTxWrsD2VTd3IXz4lM2SeUr50=
+
+Name: assets/data/models/player/head/head_0_3.xgm
+SHA1-Digest: 4rswyoV74UrFN3Lrc3TjGGifDfU=
+
+Name: res/drawable-mdpi-v4/com_facebook_button_send_icon.png
+SHA1-Digest: R5kOBI5lKCPVcxCeiBi49N367Hk=
+
+Name: assets/data/fe/hud/exported_91c494ea_00.png
+SHA1-Digest: oQvo9AkDhoosyrEl+XHcby+14cg=
+
+Name: assets/data/models/player/textures/facialhair_chinstrap.png
+SHA1-Digest: Gc793F8/3x9j37xhWSbx6AcDYk4=
+
+Name: assets/data/fe/groups/envelope.jpg
+SHA1-Digest: 7JVY80s+xUue7yOdr0/JXZVvLzE=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_black_xout.png
+SHA1-Digest: gidiAUAJjJias1MRTuSOr4/2dvI=
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_icon_disabled_dark.9.pn
+ g
+SHA1-Digest: Jo7euj4LvkDv54RWdIWxYYLnMbg=
+
+Name: assets/data/fx/coin.png
+SHA1-Digest: frZFFwO4CTMZiF+6XAWmIrB7Wto=
+
+Name: assets/data/models/goal/net1.pvrx
+SHA1-Digest: vCyqJf744xQQp/S4qAWtuDfzjco=
+
+Name: assets/data/fe/kiticon/kiticon_3.png
+SHA1-Digest: fIBnH1l779u3K8YNuI0Wq+Mhh7U=
+
+Name: assets/data/levels/lvl_00062.dat
+SHA1-Digest: rWlDRuUSCv5mT4FCL98IgjpQ4D0=
+
+Name: assets/data/models/player/head/head_0_4.xgm
+SHA1-Digest: 4LXRDGuXvYBeokfdbuazZqie3eY=
+
+Name: assets/data/text/font_script.fnt
+SHA1-Digest: GNeXuJWVCZQJuNNwxG1/CAUafo0=
+
+Name: assets/data/fe/ui/userlevel1.png
+SHA1-Digest: 2a4m7lZ3+7swXuHf1YYdkQpJQeo=
+
+Name: res/drawable-mdpi-v4/messenger_bubble_small_white.png
+SHA1-Digest: ++uO3t+ZATRRGLqr/T+nQip6LGE=
+
+Name: assets/data/fe/groups/group_ger_1213.jpg
+SHA1-Digest: 4G2amu7+12i70ZGqbENRDx80nZ0=
+
+Name: assets/data/models/player/hair/hair_5_2.xgm
+SHA1-Digest: d55YTkvVsOdcvJ/QxK6z8jx31K8=
+
+Name: assets/data/models/player/player_shadow.xgm
+SHA1-Digest: be2eXAkGogro6Y48DioJAFL/23Q=
+
+Name: res/drawable-hdpi-v4/ic_plusone_standard_off_client.png
+SHA1-Digest: SfY+3G0ROn26yscNfyqLheYZY3o=
+
+Name: assets/data/fe/feats/fe_feat_platinum.png
+SHA1-Digest: 84fABoE3iv1VHLMhWrvI5gyePdc=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_text_pressed_dark.9.png
+SHA1-Digest: pyKGvlDIcuabjUP3XyADkEc6qG4=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_black_background.9.pn
+ g
+SHA1-Digest: 2xgU0++/KN5qhzcL/Lhz8p8cTNU=
+
+Name: assets/data/fe/groups/group_2.jpg
+SHA1-Digest: Sdf3Fj6hbpUuBFlISwm46otXbBw=
+
+Name: assets/data/levels/lvl_00077.dat
+SHA1-Digest: gDBufCaY7eDkh6hslS/PyNXygnc=
+
+Name: assets/data/models/player/textures/skin_white_2.png
+SHA1-Digest: pLCDmwcBBrkvQfIzcypiR9/ho/s=
+
+Name: assets/data/licensed/kits/lfc_1213_2.png
+SHA1-Digest: rbjtrNRzIuGcKJBozcJjmLEKEeE=
+
+Name: assets/data/models/player/kits/templates/kittemplate_mask_plain.
+ png
+SHA1-Digest: QyzznOdpbiZhKeHlwpw/DCq62XQ=
+
+Name: assets/data/fe/groups/group_1007.jpg
+SHA1-Digest: j1KWkjvF1FR2NBtuOvgENc5EToY=
+
+Name: assets/data/levels/lvl_00046.dat
+SHA1-Digest: X5Mnodhx1S3RXYUlhA4GpSNT0fc=
+
+Name: assets/data/models/player/textures/boots_4.png
+SHA1-Digest: pe343IkKxk5//1CAueGgKuNE4Rg=
+
+Name: assets/data/models/pitch/pattern_7.png
+SHA1-Digest: IRclvdxUKMqLFw7YTcCVRHkIMcM=
+
+Name: assets/data/fe/ui/fe_background.jpg
+SHA1-Digest: 3O5hw53O8Hg8aItKr5Cb41sK8IM=
+
+Name: assets/data/models/physball/ball.xgm
+SHA1-Digest: swa43cwOMM9JBcO5YbD0dVK/7nw=
+
+Name: assets/data/models/player/hair/hair_3_1.xgm
+SHA1-Digest: TmjCedLj13+WWT9jDPx/BfQE+Q8=
+
+Name: assets/data/fe/ui/userlevel6.png
+SHA1-Digest: +B03qsfIwWMQHRVZKQUkaJ5tFXg=
+
+Name: assets/data/models/player/hair/hair_3_2.xgm
+SHA1-Digest: evrqqXI6b7KiyYcBN5K1oa66nqQ=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_text_pressed_dark.9.png
+SHA1-Digest: OIRGcM9wwTMJqudjfOzKjfWhqx0=
+
+Name: assets/data/levels/lvl_00007.dat
+SHA1-Digest: s5R9l8heOjsa/h/Qmx3b+seBTqE=
+
+Name: assets/data/models/player/hair/hair_9_4.xgm
+SHA1-Digest: ZrWH+GkA+wOaDmyyYGkemHQACdY=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_text_disabled_focus_dark
+ .9.png
+SHA1-Digest: R0rCQap54Xf4ElOYS7zj9TUQB6s=
+
+Name: assets/data/models/specialfx/crowd.png
+SHA1-Digest: aHgpUO1ncBy5i+XAVR6l8/r1B+A=
+
+Name: assets/data/fe/ui/photo0.jpg
+SHA1-Digest: cJ6gCHcTgjGeuh1x3EgcSf41fgk=
+
+Name: assets/data/levels/lvl_00103.dat
+SHA1-Digest: lXjm5opxMr+/NQ3BtM8hU41lpAc=
+
+Name: assets/data/text/font_headline_00.png
+SHA1-Digest: MchwjB+i4+BFzCw7EW76+GWcioo=
+
+Name: assets/data/models/player/textures/skin_whitetanned_2.png
+SHA1-Digest: Zi+Mbd4CKKZfzzJaD5UMxc0uanU=
+
+Name: assets/data/models/player/head/head_2_5.xgm
+SHA1-Digest: yPuGzviT7Q7u2I76X408rH3DRrU=
+
+Name: assets/data/models/sky/sky_night.jpg
+SHA1-Digest: CaMoCtVTFwzCMZn0btAYZ0XbteI=
+
+Name: assets/data/levels/lvl_00120.dat
+SHA1-Digest: kXPP7u1UB28xAQ8Bk4wJgVWXPYc=
+
+Name: assets/data/licensed/kits/acm_1213_1.png
+SHA1-Digest: aG7t43Fue5VEIGj4nQSJoMaO1o8=
+
+Name: assets/data/fe/adverts/advert_chelsea.jpg
+SHA1-Digest: Fm+0UkmiqpLD4D+y+7aMdIv2CH4=
+
+Name: assets/data/models/player/hair/hair_7_3.xgm
+SHA1-Digest: NJFmw9LM6rs7yr2CC4GPJAZWUqU=
+
+Name: assets/data/levels/lvl_00030.dat
+SHA1-Digest: puUMAshDtkJUJqVSjalzpC+gkik=
+
+Name: assets/data/models/player/hair/hair_1_1.xgm
+SHA1-Digest: GPCf6buGzXiovVFel0/r4ygQD6M=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_blue_background.9.png
+SHA1-Digest: sC70NtI1TOrQ25tTttVbTOvGpzY=
+
+Name: assets/data/licensed/kits/ars_1213_0.png
+SHA1-Digest: qXty1td94LGgoxK3oaHt1kU41Nk=
+
+Name: assets/data/levels/lvl_00135.dat
+SHA1-Digest: Fro8pfZ+kKIgqADNjhHXRFP5oPI=
+
+Name: res/drawable/com_facebook_button_send_background.xml
+SHA1-Digest: pROVmf+EtBI9Pe0EFQWltY4L2xM=
+
+Name: assets/data/levels/lvl_00118.dat
+SHA1-Digest: tdlHIkE/Siv+RTX+I5ltayamHcQ=
+
+Name: res/drawable-hdpi-v4/messenger_bubble_large_blue.png
+SHA1-Digest: +kUhWcAYgCTzo/QohKlJRh4u/lg=
+
+Name: res/color/wallet_primary_text_holo_light.xml
+SHA1-Digest: DfE0QlmQhBfJVEaK7063nJvOrts=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_icon_disabled_focus_dark.
+ 9.png
+SHA1-Digest: dYDfYdQeVCs4/1WeSohObo/Y42U=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_text_pressed_light.9.png
+SHA1-Digest: YA4050FPgpAFuw6xQI3jFSgIwVQ=
+
+Name: assets/data/fe/ui/photo5.jpg
+SHA1-Digest: P9D1VvALT9eaasQq6U/ZJeRltIA=
+
+Name: assets/data/models/player/textures/boots_3.png
+SHA1-Digest: vQJvFcG9VtBUhRYykv6z22ZWzbI=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_icon_disabled_focus_ligh
+ t.9.png
+SHA1-Digest: KfT1DbEuXyhvG18n0yILeVsK0Vo=
+
+Name: assets/data/licensed/kits/ben_1213_3.png
+SHA1-Digest: E6gfXXwaP1/iCEUBQG32iLUbHtc=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_black_topnub.png
+SHA1-Digest: 9OR68UmIYlhlkWt56QGdFVj0nR0=
+
+Name: assets/data/anims/animdb.adb
+SHA1-Digest: yYbcrzsU6EkWKH2YCUOyZNaEUkM=
+
+Name: assets/data/levels/lvl_00134.dat
+SHA1-Digest: pR9BLmJ+o/TkST9+6daWz5lrWwI=
+
+Name: assets/data/models/player/hair/hair_4_4.xgm
+SHA1-Digest: e1BwDpvRhZGE9D1Nv5ZfhCLc6KA=
+
+Name: assets/data/models/player/textures/facialhair_lightbeard.png
+SHA1-Digest: 1QVR9PGkFsF1LXOh7pBcnDHk2PM=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_blue_xout.png
+SHA1-Digest: VpSoMW/6yLkYe65/CO1eWu25/vg=
+
+Name: assets/data/models/player/textures/skin_white_1.png
+SHA1-Digest: zZFZk/8vITTtL/1ir+fobD5+Bx0=
+
+Name: assets/data/models/player/head/head_0_5.xgm
+SHA1-Digest: mkqGm3ckzrDtOEtahWtiuukl4TQ=
+
+Name: res/drawable-mdpi-v4/ic_plusone_tall_off_client.png
+SHA1-Digest: 3ocjamXiDDzZQ9Er9Iv+AG/CvIc=
+
+Name: assets/data/levels/lvl_00061.dat
+SHA1-Digest: ymeztY3f4khzZkTznGJoVqwpXgU=
+
+Name: assets/data/fx/target.png
+SHA1-Digest: y8Fsc3QJnUsG0qYeMV0nWCSAe44=
+
+Name: assets/data/models/player/kits/templates/kittemplate_mask_quarts
+ .png
+SHA1-Digest: j/sKzQfaIqgzPcDY/jT7DXWuJ50=
+
+Name: assets/data/fe/ui/social_view.png
+SHA1-Digest: 7Jh2wJ4LZJUL0VZxnodFDGnA+CA=
+
+Name: assets/data/models/player/hair/hair_2_3.xgm
+SHA1-Digest: vOaapiUQSKKmIUUo/efaWir3kvY=
+
+Name: assets/data/fe/groups/group_3.jpg
+SHA1-Digest: F9SkHptB2KSjRsTzZls8IegD04Q=
+
+Name: assets/data/licensed/logos/logo_mcfc.png
+SHA1-Digest: neImrofFhru/0PHOUtLIFYJi/no=
+
+Name: res/drawable-xhdpi-v4/messenger_bubble_large_blue.png
+SHA1-Digest: 9mTJ+uFJzZRySt1VXF1D/4v9fq4=
+
+Name: assets/data/levels/lvl_00033.dat
+SHA1-Digest: 53JyhUPos0a2L3AcVKQ0LLXtSmc=
+
+Name: assets/data/models/player/hair/hair_5_5.xgm
+SHA1-Digest: XThN0aQWCFZZ9xs5MQXioF7KScM=
+
+Name: assets/data/levels/lvl_00076.dat
+SHA1-Digest: rtj2LRBJE8xp2ReSg8aLoHp1G40=
+
+Name: res/drawable-xhdpi-v4/ic_plusone_tall_off_client.png
+SHA1-Digest: rRjIC9V51TgZe2Muk+QxNRxDB4k=
+
+Name: assets/data/fe/groups/group_bra_1213.jpg
+SHA1-Digest: p/x95DdJa0UHJNc3/wG/CqIfhGA=
+
+Name: assets/data/fe/ui/photo1.jpg
+SHA1-Digest: k9Ibxc+cMa7A6FtWcPaw/hreVNs=
+
+Name: assets/data/licensed/logos/logo_acm.png
+SHA1-Digest: I+ywlF82O5bVsbQyg4F51S9DPs4=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_icon_normal_light.9.png
+SHA1-Digest: alk9qCjovoayqfBmhKb0OSABN44=
+
+Name: assets/WP8/ApplicationIcon.png
+SHA1-Digest: K/wFAFNEd/c+fyjtaMheiUEvpzQ=
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_text_disabled_focus_lig
+ ht.9.png
+SHA1-Digest: wv2dVvaU2YokwLE9rPy/vR71x8o=
+
+Name: assets/data/models/goal/net4.pvrx
+SHA1-Digest: xbPAc069vUGqSKOkmsnHHCWa9K0=
+
+Name: assets/data/models/player/kits/templates/kittemplate_mask_halves
+ .png
+SHA1-Digest: 3eTcap0NXA8QnTsM9mZQcg1919w=
+
+Name: assets/data/levels/lvl_00006.dat
+SHA1-Digest: 2xPesAy/zf9tsbVk1IrUM2TBgOE=
+
+Name: assets/data/fx/dot0.png
+SHA1-Digest: BqYapRvyZDQsVpJsJQW4S+AiQ70=
+
+Name: res/drawable-xxhdpi-v4/common_signin_btn_icon_focus_light.9.png
+SHA1-Digest: PQepBgnG9/NfWmEsB0xZninuUKM=
+
+Name: assets/data/licensed/kits/acm_1213_0.png
+SHA1-Digest: lcy4qYTiIQcgDPK8m1BWaSFSE+M=
+
+Name: assets/data/models/player/body/shadow.xgm
+SHA1-Digest: lm4Aqmas3kEoFGtNSiZRHe0R9As=
+
+Name: assets/data/models/player/hair/hair_3_3.xgm
+SHA1-Digest: 0fviI6Y0Yqiy+o/MEM+/JfA70OY=
+
+Name: assets/data/levels/lvl_00049.dat
+SHA1-Digest: 94y02g4eGbn4v2Ys6n63aopiXXs=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_text_normal_dark.9.png
+SHA1-Digest: f8NYPVOXcYBwuQSENH+eJEOJeV4=
+
+Name: assets/data/levels/lvl_00106.dat
+SHA1-Digest: leDS2u9neI9pMhf7hLLW33Tb/pQ=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_blue_topnub.png
+SHA1-Digest: 5SQuqZIQRsYoN4TBMlAnsPgKzLU=
+
+Name: assets/data/fe/ui/userlevel2.png
+SHA1-Digest: KFi8iB+XWShMUImxQD39UaHe5iU=
+
+Name: assets/data/fe/groups/group_es.jpg
+SHA1-Digest: EJbdPl77f0pOxOj1Gj87Beq2MFU=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_icon_focus_light.9.png
+SHA1-Digest: Cv+J7vU8p5tdCif6GMDKlPPRC6M=
+
+Name: assets/data/fx/star1.png
+SHA1-Digest: F3f5avH7ZLKeYV2EdwturyrwwyY=
+
+Name: assets/data/models/player/hair/hair_1_2.xgm
+SHA1-Digest: FKY6yyavDHofdA8Y9mys6IDP3I8=
+
+Name: assets/data/fe/groups/group_nl.jpg
+SHA1-Digest: EZ90vTq/TRma/TGVzwIw4tMjpho=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_icon_normal_light.9.png
+SHA1-Digest: BoLkfiIFe77i34exfP7BramG/ho=
+
+Name: res/drawable/com_facebook_button_login_silver_background.xml
+SHA1-Digest: eNZiIkJB0528HlD3xrb4u0UN748=
+
+Name: res/layout/splash_screen.xml
+SHA1-Digest: C5y5PUEjCMSggph5wB7OcaPSDNM=
+
+Name: assets/data/licensed/kits/ars_1213_1.png
+SHA1-Digest: kaI28jn/2cRUG90iMcQwG2zHz+o=
+
+Name: assets/data/licensed/kits/ars_1213_3.png
+SHA1-Digest: Bh9g0nIPVCq+OLG7ac/NCJlLckU=
+
+Name: assets/data/fe/groups/group_4.jpg
+SHA1-Digest: 6x4T7b0N+Z+/AjMvYldVRK+8UD8=
+
+Name: assets/data/models/player/hair/hair_7_5.xgm
+SHA1-Digest: u17XIES2YqNIhdy/5Dde2K4iBys=
+
+Name: assets/data/models/player/textures/skin_white_0.png
+SHA1-Digest: 0NXzVPOSe+PL/UrnsuoktGAb7ak=
+
+Name: assets/data/models/player/hair/hair_1_3.xgm
+SHA1-Digest: a3NzAp6Dek9MWW+ZmUiS9P5UF3k=
+
+Name: res/drawable/common_signin_btn_text_light.xml
+SHA1-Digest: pZXzJJuJSMrDIb6L/aY5XfbMRik=
+
+Name: assets/data/fe/ui/camera.png
+SHA1-Digest: 9kMfP+rXZt/KcPXrYncv4+QjFNM=
+
+Name: assets/data/fe/adverts/advert_liverpool13_a.jpg
+SHA1-Digest: NfbC5Qd1w/Ee4h38yPpYooycdtA=
+
+Name: assets/data/models/player/textures/boots_2.png
+SHA1-Digest: 8Du66H5lE1Zi6HLnSB+3t+t1LPU=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_text_normal_light.9.png
+SHA1-Digest: xa+o97ZNQDyD6tCp4L4gmqdoPrs=
+
+Name: assets/data/models/player/kits/templates/kittemplate_mask_check.
+ png
+SHA1-Digest: QOyVNSASfszsP+EK6+qhs24KsDQ=
+
+Name: assets/data/levels/lvl_00133.dat
+SHA1-Digest: zozfit/Z1lZ7NR3ss5kS2v2EZ8U=
+
+Name: assets/data/fe/groups/group_es_1213.jpg
+SHA1-Digest: uTMC8Vczgf9Kg2l6CadUcCQY9aE=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_icon_normal_light.9.png
+SHA1-Digest: T7jCCqaBHZydFrghJhlARmdI7xk=
+
+Name: assets/data/models/player/hair/hair_4_5.xgm
+SHA1-Digest: lpwbwoJKU7L+mXXbfCY/IW55ZDM=
+
+Name: assets/data/fe/kiticon/kiticon_1.png
+SHA1-Digest: ETQ91wI+tiJL06WD+oaGN3N9DGY=
+
+Name: assets/WP8/tiles/FlipCycleTileSmall.png
+SHA1-Digest: Gb6FFKmxORuhHNlHJUDiOvqGXz0=
+
+Name: assets/data/models/player/hair/hair_5_4.xgm
+SHA1-Digest: eJXHoVOAXHIUgfkk67GETJC2+iQ=
+
+Name: assets/data/fe/ui/photo2.jpg
+SHA1-Digest: wCZNpMfsxwuCev8Yp0QXTDVXzEU=
+
+Name: assets/data/fe/feats/fe_feat_locked.png
+SHA1-Digest: /MsCQAC9LkpbiwgGHf5BCauGH1M=
+
+Name: assets/data/models/player/hair/hair_2_4.xgm
+SHA1-Digest: Cl6z9gx2vLtMG8kNb3ouuhydu3c=
+
+Name: assets/data/fe/adverts/advert_liverpool_a.jpg
+SHA1-Digest: bQfWbpCrJK+0wwPZ8L/8FaJG5SU=
+
+Name: res/drawable-hdpi-v4/ic_plusone_medium_off_client.png
+SHA1-Digest: iP8qRXkY+XNmRoVEr+A6b2fLfF4=
+
+Name: assets/data/game/intercept.dat
+SHA1-Digest: pYs/gorZsRvzUYJ/TF/9UzMAsQI=
+
+Name: res/layout/com_facebook_login_fragment.xml
+SHA1-Digest: O1om+Hc9xTlbUsocBHRA3PKsr8Y=
+
+Name: res/drawable/common_signin_btn_icon_dark.xml
+SHA1-Digest: 17KsyK4a9E/MgYS/NeBhSrLAe+g=
+
+Name: assets/data/levels/lvl_00075.dat
+SHA1-Digest: KNVsKtY3EW9ZihfKgmEKG4qrO2E=
+
+Name: res/drawable-mdpi-v4/com_facebook_profile_picture_blank_square.p
+ ng
+SHA1-Digest: ii3g4mqHjQXtghNZE1cibJA1Jbs=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_text_disabled_dark.9.png
+SHA1-Digest: +qORW9oS7s5/oY5Z1R4KkQ+aJ1g=
+
+Name: assets/data/fe/ui/fe.atlas
+SHA1-Digest: SxD/q5qk8uwJvbRyljvISCiEWwM=
+
+Name: assets/data/levels/lvl_00032.dat
+SHA1-Digest: 7y3OoQJ34cqQJ1l4aogqdWMiRsQ=
+
+Name: assets/data/models/player/kits/templates/kittemplate_mask_dsplit
+ .png
+SHA1-Digest: RQZPtypvHd3poXqaDBIA1/bImPs=
+
+Name: assets/data/fe/groups/group_1009.jpg
+SHA1-Digest: OgfJzM0o47V6gIvo1nG4GiEo1d4=
+
+Name: res/drawable-xhdpi-v4/common_signin_btn_icon_disabled_focus_dark
+ .9.png
+SHA1-Digest: KfT1DbEuXyhvG18n0yILeVsK0Vo=
+
+Name: assets/data/levels/lvl_00048.dat
+SHA1-Digest: UZeGyFAp7O0NFI7Xgy7VScCOM1w=
+
+Name: assets/data/levels/lvl_00005.dat
+SHA1-Digest: M2rJ+tfTC2yRdEO0YstwgWtJELc=
+
+Name: res/drawable-tvdpi-v4/ic_plusone_standard_off_client.png
+SHA1-Digest: bCfalDf3dtwVG4mH7KjMYlR/m8c=
+
+Name: assets/data/fe/kiticon/kiticon_0.png
+SHA1-Digest: NfTKwiIdPV7PfQZ+x24Ppke/ioE=
+
+Name: assets/data/fx/dot1.png
+SHA1-Digest: 4p5t46GHtcgijtnca1hVjxogThw=
+
+Name: assets/data/models/player/hair/hair_3_4.xgm
+SHA1-Digest: D8HWKm9zb1lujD177QTALqWKiG0=
+
+Name: assets/data/fe/ui/game_circle.png
+SHA1-Digest: iR1bifAvfkZ5aEVc5fHopqCp7hk=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_icon_focus_light.9.png
+SHA1-Digest: hqxe2Ap9MZsAqBPDoV+yim7NXFM=
+
+Name: assets/data/models/player/hair/hair_6_5.xgm
+SHA1-Digest: ji2nPb4/15XpIC/atLnRYQOGg1k=
+
+Name: assets/data/fe/ui/userlevel3.png
+SHA1-Digest: fR4Us0oGbTdxWiSBIvEhrBxEUxU=
+
+Name: res/drawable-mdpi-v4/common_signin_btn_text_disabled_focus_dark.
+ 9.png
+SHA1-Digest: r5BaJcm8YInShTypnaU/gf6UKTQ=
+
+Name: assets/data/levels/lvl_00105.dat
+SHA1-Digest: ngxKu/RKPITq3NEVJX41wrA8m50=
+
+Name: assets/data/levels/lvl_00060.dat
+SHA1-Digest: dUsQ02rjRt+oCSl7+y6cbV9vKYo=
+
+Name: res/drawable-xxhdpi-v4/messenger_button_send_round_shadow.png
+SHA1-Digest: SYt9v5I6t4FWa0R+XJp60aTLTuQ=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_blue_background.9.png
+SHA1-Digest: catelxgP4Vurpy+V7+L3PNxSwKk=
+
+Name: assets/data/x_ios/levels.dat
+SHA1-Digest: junkZJPYagr5oVLl+IPC7WXOTgg=
+
+Name: res/drawable-hdpi-v4/common_signin_btn_icon_pressed_light.9.png
+SHA1-Digest: XfiPEQDAz6Ng5Q70xPZblJiqGT8=
+
+Name: res/drawable-hdpi-v4/com_facebook_button_like_icon_selected.png
+SHA1-Digest: AI82AcgbBGuUm0saKN6cW1HPv+w=
+
